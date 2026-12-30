@@ -26,11 +26,43 @@ dialog form{position:sticky;top:0;left:0;text-align:right}
  .guideNav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 10px}.guideNav button.here{background:var(--blue);color:#fff;border-color:var(--blue)}.guideJump{display:none;margin:8px 0 14px;width:100%;padding:9px;border:1px solid var(--line);border-radius:9px;background:#fff}.unit[hidden]{display:none}.guideHeading{background:linear-gradient(135deg,#eef6ff,#fff);border:1px solid #d9e8f7;border-radius:16px;padding:20px 22px;margin-bottom:14px}.guideHeading h2{margin:3px 0 5px}.guideHeading p{margin:4px 0;color:var(--muted)}.guideHeading .eyebrow{font-size:12px;letter-spacing:.08em;color:var(--blue);font-weight:800}.guideIntro{font-size:15px}.guideActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.guideActions button{background:#fff}.guideHeading+section{padding:22px}.guideHeading+section h3{color:#0f3b77;margin-top:22px}.guideHeading+section h3:first-child{margin-top:0}.key,.formula{background:#eff6ff;border-left:4px solid var(--blue);padding:11px 14px;margin:12px 0;border-radius:8px;font-weight:650}.example{border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin:12px 0;background:#fff}.example summary{cursor:pointer;font-weight:700;color:#0f3b77}.example div{padding:10px 0 2px}.tableWrap{overflow-x:auto;margin:12px 0}.tableWrap table,.truth{border-collapse:collapse;width:100%;min-width:520px}.tableWrap th,.tableWrap td,.truth th,.truth td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}.tableWrap th,.truth th{background:#eef6ff}.sourceFigure{margin:14px 0;padding:12px;background:#f8fafc;border:1px dashed #cbd5e1;border-radius:12px}.sourceFigure img{display:block;max-width:100%;max-height:450px;object-fit:contain;margin:0 auto;cursor:zoom-in}.sourceFigure small{display:block;color:var(--muted);margin-top:7px}.interactive{margin:14px 0;padding:12px;background:#f8fbff;border:1px solid #d9e8f7;border-radius:12px;overflow:auto}.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:9px}.controls select{padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:#fff}.svgbox{min-height:80px}.svgbox svg{display:block;max-width:100%;height:auto;margin:auto}.cycle{display:flex;flex-wrap:wrap;gap:5px;align-items:center;line-height:2}.cycle span{background:#e6eef7;border-radius:7px;padding:2px 8px}.cycle span.now{background:#2563eb;color:#fff;font-weight:800}.truth tr.on{background:#ecfdf5;font-weight:700}@media(max-width:650px){.guideNav{display:none}.guideJump{display:block}.guideHeading+section{padding:14px}.guideHeading{padding:16px}.tableWrap table,.truth{min-width:460px}}
 #returnLesson{margin:0 0 15px}.guideNav{display:grid;grid-template-columns:repeat(3,1fr)}.guideNav button{text-align:left;font-size:14px}.guideHeading{margin-top:14px}.guideHeading+section{font-size:17px;line-height:1.9;overflow-wrap:anywhere}.guideHeading+section p{margin:12px 0}.svgbox svg{width:100%;max-width:570px}.guideHeading+section h3{margin-top:32px}.sourceFigure small{text-align:center}.guideActions.bottom{justify-content:space-between}.truth,.tableWrap table{min-width:0}.truth th,.truth td{text-align:center;padding:4px}.example{background:#f2f8ff}.example summary:before{content:'例题　';color:#1466ce}.example[open] div{border-top:1px solid #d6e5f6;margin-top:8px}.guideJump{font-weight:bold;color:#0f3b77}#scopeAns{color:#176b91;font-size:15px}
 @media(max-width:850px){.guideNav{display:none}.guideJump{display:block}.guideHeading+section{font-size:16px}.tableWrap th,.tableWrap td{font-size:14px;padding:7px 5px}.tableWrap th{white-space:nowrap}.interactive{padding:7px}.guideHeading h2{font-size:22px}.sourceFigure{padding:7px}}
+.q .answer{background:#f6fafc;border:1px solid #d5e5ea;padding:12px 16px}
+.q .answer[open]>p{color:#056048;border-bottom:1px solid #dbe8eb;padding:6px 0 12px}
+.solutionSteps{counter-reset:step;list-style:none;margin:12px 0 18px;padding:0;max-width:920px;line-height:1.9}
+.solutionSteps li{position:relative;padding-left:34px;margin:12px 0;counter-increment:step}
+.solutionSteps li:before{content:counter(step);position:absolute;top:3px;left:0;border-radius:50%;background:#dfedff;color:#15488a;width:24px;text-align:center;font:bold 14px/24px system-ui}
+.calcBox{margin:14px 0;padding:14px;background:white;border:1px solid #dae4ed;border-radius:12px;line-height:1.55}
+.calcBox figcaption{font-weight:700;color:#173b62}
+.calcBox small{color:#51647c}
+.calcGrid{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px}
+.calcGrid table{border-collapse:collapse;font-size:15px;flex:1 1 270px;max-width:510px;text-align:center;font-variant-numeric:tabular-nums}
+.calcGrid th,.calcGrid td{padding:5px;border:1px solid #dbe4ec}
+.calcGrid th{background:#eff5fb;color:#284666}
+.calcGrid td:last-child{font-weight:700}
+.calcGrid tr.chosen{background:#d9f6ec;color:#035642;font-weight:700}
+.calcGrid tr:has(input){cursor:pointer}
+.calcGrid input{accent-color:#047857;margin:0;vertical-align:middle;width:17px;height:17px}
+.traceView{flex:1 1 290px;max-width:440px;margin:auto;text-align:center;min-width:0}
+.traceView:empty{display:none}
+.traceView svg{display:block;width:100%;height:auto}
+.traceView .digitView{width:80px;margin:auto}
+.logicView strong{font-size:14px;color:#294865}
+.logicView+.logicView{border-top:1px solid var(--line);padding-top:8px}
+@media(max-width:600px){
+.q .answer{padding:10px}
+.solutionSteps li{padding-left:27px}
+.solutionSteps li:before{width:21px;font-size:13px;line-height:21px;top:5px}
+.calcBox{margin-left:-27px;padding:8px}
+.calcGrid table{font-size:14px;width:100%;min-width:0}
+.calcGrid td,.calcGrid th{padding:5px 2px}
+.calcGrid td:has(input){padding:7px 3px}
+}
+
 </style></head>
 <body>
 <header><div class="bar"><div class="brand">⚡ 电子技术期末复习站</div><div class="nav"><button class="active" data-mode="home">总览</button><button data-mode="lesson">讲义</button><button data-mode="bank">题库</button><button data-mode="plan">计划</button></div></div></header>
 <main>
-<div id="home" class="mode show"><div class="hero"><h1>电子技术 · 期末复习</h1><p>14 节讲义 · 25 份作业 · 196 道原题。看图学电路，按专题练习。</p><button onclick="showMode('bank')">进入作业题库</button> <button onclick="showMode('lesson')">章节讲义</button></div><div class="stats"><div class="stat"><strong id="totalQ">196</strong><span>道已整理题目</span></div><div class="stat"><strong id="assignments">25</strong><span>份作业</span></div><div class="stat"><strong id="doneCount">0</strong><span>道已标记掌握</span></div></div><section><h2>作业目录</h2><div id="directory"></div></section><section><h2>考试重点路线</h2><div class="lesson"><div class="tag">模电基础</div><ul><li>电阻、电容、电感的基础特性和设备使用</li><li>二极管的符号、伏安特性、电路分析与应用</li><li>三极管的结构、工作区、开关与放大</li><li>集成运算放大器的线性区、非线性区和典型电路</li></ul></div><div class="lesson"><div class="tag">数电基础</div><ul><li>逻辑门、逻辑代数、进制和 8421 BCD 码</li><li>组合逻辑设计、波形图、编码器、译码器和数码管</li><li>触发器、计数器、74LS160/161 和任意进制设计</li></ul></div><div class="tip"><b>复习策略</b> 作业先全部过一遍。计算题必须写出判定、等效电路、公式和单位，图题优先练“认符号、认极性、认工作区”。</div></section></div>
+<div id="home" class="mode show"><div class="hero"><h1>电子技术 · 期末复习</h1><p>14 节讲义 · 25 份作业 · 196 道原题，逐题配有分步解析。</p><button onclick="showMode('bank')">进入作业题库</button> <button onclick="showMode('lesson')">章节讲义</button></div><div class="stats"><div class="stat"><strong id="totalQ">196</strong><span>道已整理题目</span></div><div class="stat"><strong id="assignments">25</strong><span>份作业</span></div><div class="stat"><strong id="doneCount">0</strong><span>道已标记掌握</span></div></div><section><h2>作业目录</h2><div id="directory"></div></section><section><h2>考试重点路线</h2><div class="lesson"><div class="tag">模电基础</div><ul><li>电阻、电容、电感的基础特性和设备使用</li><li>二极管的符号、伏安特性、电路分析与应用</li><li>三极管的结构、工作区、开关与放大</li><li>集成运算放大器的线性区、非线性区和典型电路</li></ul></div><div class="lesson"><div class="tag">数电基础</div><ul><li>逻辑门、逻辑代数、进制和 8421 BCD 码</li><li>组合逻辑设计、波形图、编码器、译码器和数码管</li><li>触发器、计数器、74LS160/161 和任意进制设计</li></ul></div><div class="tip"><b>复习策略</b> 作业先全部过一遍。计算题必须写出判定、等效电路、公式和单位，图题优先练“认符号、认极性、认工作区”。</div></section></div>
 <div id="lesson" class="mode"><div class="hero"><h1>复习讲义</h1><p>按基础、模电、数电分成 14 个专题。先看结论，再看推导，最后做对应作业。</p></div><div class="guideNav"><button onclick="openUnit(0)">01　电阻、电容与电感</button><button onclick="openUnit(1)">02　示波器与万用表</button><button onclick="openUnit(2)">03　二极管的符号与伏安特性</button><button onclick="openUnit(3)">04　多管导通、限幅与钳位</button><button onclick="openUnit(4)">05　直流稳压电源</button><button onclick="openUnit(5)">06　三极管工作区与开关</button><button onclick="openUnit(6)">07　运放的线性区与比例运算</button><button onclick="openUnit(7)">08　电压比较器与传感器</button><button onclick="openUnit(8)">09　进制转换与 8421 BCD</button><button onclick="openUnit(9)">10　逻辑门、化简与反演</button><button onclick="openUnit(10)">11　波形图与组合逻辑设计</button><button onclick="openUnit(11)">12　编码器、译码器与数码管</button><button onclick="openUnit(12)">13　触发器与时序波形</button><button onclick="openUnit(13)">14　74LS160、161 与任意进制</button></div><select id="jump" aria-label="选择讲义专题" class="guideJump" onchange="openUnit(+this.value)"><option value="0">01　电阻、电容与电感</option><option value="1">02　示波器与万用表</option><option value="2">03　二极管的符号与伏安特性</option><option value="3">04　多管导通、限幅与钳位</option><option value="4">05　直流稳压电源</option><option value="5">06　三极管工作区与开关</option><option value="6">07　运放的线性区与比例运算</option><option value="7">08　电压比较器与传感器</option><option value="8">09　进制转换与 8421 BCD</option><option value="9">10　逻辑门、化简与反演</option><option value="10">11　波形图与组合逻辑设计</option><option value="11">12　编码器、译码器与数码管</option><option value="12">13　触发器与时序波形</option><option value="13">14　74LS160、161 与任意进制</option></select><div class="unit" hidden>
 <div class="guideHeading"><div class="eyebrow">基础　/　01 of 14</div><h2>电阻、电容与电感</h2><p class="guideIntro">先看电源和时刻，再决定能不能等效成开路或短路。</p><div class="guideActions"><button onclick="practice('1.1')">练习 1.1 题库</button></div></div><section><h3>三个元件，三条关系</h3><div class="tableWrap"><table><thead><tr><th>元件</th><th>关系式</th><th>直流稳态与突变</th></tr></thead><tbody><tr><td>电阻 R</td><td>u=Ri</td><td>耗能，电压和电流同相</td></tr><tr><td>电容 C</td><td>i=C·du/dt</td><td>稳态开路，电容电压不能突变</td></tr><tr><td>电感 L</td><td>u=L·di/dt</td><td>稳态短路，电感电流不能突变</td></tr></tbody></table></div><p>这里按理想元件、有限电流与有限电压讨论。刚接通时先沿用原来的电容电压、电感电流。原来未储能，接通瞬间电容电压为零，可按短路算；电感电流为零，可按开路算。经过足够长时间再换成直流稳态等效电路。</p><div class="key">容抗 Xᴄ=1/(2πfC)　　感抗 Xʟ=2πfL</div><p>频率增大，电容更容易通过交流，电感更阻碍交流。“隔直通交”和“通直阻交”描述的是这种趋势。正弦稳态时，电容电流超前电压 90°，电感电流滞后电压 90°。</p><h3>识别与读数</h3><p>电阻串联直接相加，并联先加倒数。两只并联 R=R₁R₂/(R₁+R₂)，结果小于较小的那只。电容并联相加、串联加倒数。电感没有互感时串并联规则同电阻。</p><p>五环电阻前三环是有效数字，第四环是倍率，最后一环是误差。黑棕红橙黄绿蓝紫灰白依次是 0～9。金色倍率为 0.1，银色为 0.01。四色环只有前两位是有效数字。</p><div class="sourceFigure"><div data-fig="1.1.11"></div><small>电容标记 104，末位表示补四个零，单位是 pF。</small></div><details class="example"><summary>棕、棕、橙、金、棕的五环电阻是多少？104 电容等于多少 μF？</summary><div>有效数字 113，乘金色倍率 0.1，末环棕色是 ±1%，所以为 11.3 Ω ±1%。104 表示 10×10⁴ pF=100 nF=0.1 μF。</div></details><details class="example"><summary>5 V 直流源经 1 kΩ 给未充电电容充电。刚接通和稳定后，电流各是多少？</summary><div>接通时电容电压仍为零，电阻上有 5 V，电流 5 mA。稳态后电容相当于开路，电流为零，电容两端为 5 V。</div></details></section></div>
 <div class="unit" hidden>
@@ -58,7 +90,7 @@ dialog form{position:sticky;top:0;left:0;text-align:right}
 <div class="unit" hidden>
 <div class="guideHeading"><div class="eyebrow">数电　/　13 of 14</div><h2>触发器与时序波形</h2><p class="guideIntro">先认有效时刻，再逐拍更新状态。</p><div class="guideActions"><button onclick="practice('7.1')">练习 7.1 题库</button><button onclick="practice('7.2')">练习 7.2 题库</button></div></div><section><h3>时序电路为什么要看初态</h3><p>组合逻辑的输出由当前输入决定。时序逻辑还记住以前的状态。同一组输入可能因为初始 Q 不同而得到不同的波形，作答时要先标明 Q 的初值。</p><div class="tableWrap"><table><thead><tr><th>触发方式</th><th>识图线索</th><th>何时允许更新</th></tr></thead><tbody><tr><td>高电平有效</td><td>电平控制端无圈</td><td>高电平期间</td></tr><tr><td>低电平有效</td><td>电平控制端有圈</td><td>低电平期间</td></tr><tr><td>上升沿</td><td>时钟端有边沿标记，无圈</td><td>0→1 瞬间</td></tr><tr><td>下降沿</td><td>时钟端有边沿标记，有圈</td><td>1→0 瞬间</td></tr></tbody></table></div><p>电平敏感器件在有效窗口内可随输入变化。边沿触发器只在指定跳变处采样。若有异步清零或置位，先看它们是否有效，再看时钟。</p><div class="tableWrap"><table><thead><tr><th>类型</th><th>有效时刻的下一状态</th></tr></thead><tbody><tr><td>D</td><td>Q⁺=D</td></tr><tr><td>T</td><td>T=0 保持，T=1 翻转</td></tr><tr><td>JK</td><td>00 保持，01 清零，10 置一，11 翻转</td></tr><tr><td>基本 RS，高有效</td><td>SR 为 00 保持，01 清零，10 置一，11 禁用</td></tr></tbody></table></div><div class="sourceFigure"><div data-fig="7.1.1"></div><small>各级 JK 均接 1，后一级时钟来自前一级 Q。观察时钟口的圆圈和边沿标记。</small></div><details class="example"><summary>初始 Q₂Q₁Q₀=000，图中前四个 CP 下降沿后稳定状态依次是什么？</summary><div>001、010、011、100。每级遇到本级时钟下降沿才翻转。Q₀ 从 1 变为 0 才带动 Q₁，Q₁ 下降才带动 Q₂。这是异步逐级计数，分析稳定状态时忽略各级短暂传播延迟。</div></details><details class="example"><summary>D 触发器上升沿采样，初态 0。四个上升沿到来时 D 依次为 1、1、0、1。怎样画 Q？</summary><div>在第 1、3、4 个上升沿改变电平，四次采样后依次为 1、1、0、1。第 2 个上升沿前后值相同，无须人为画出跳变。</div></details></section></div>
 <div class="unit" hidden>
-<div class="guideHeading"><div class="eyebrow">数电　/　14 of 14</div><h2>74LS160、161 与任意进制</h2><p class="guideIntro">先数稳定状态，再决定反馈接清零端还是置数端。</p><div class="guideActions"><button onclick="practice('7.1')">练习 7.1 题库</button><button onclick="practice('7.2')">练习 7.2 题库</button><button onclick="practice('7.3')">练习 7.3 题库</button></div></div><section><h3>位数、模与同步</h3><p>n 位有 n 个二进制存储位，最多 2ⁿ 种状态。模 M 是一个循环内不同稳定状态的个数，至少需要满足 2ⁿ≥M 的 n。同步计数器各级共用时钟，异步计数器逐级传递。计数是否同步与清零是否同步是两件事。</p><p>74LS160 是四位十进制计数器，正常数 0～9。74LS161 是四位二进制计数器，正常数 0～15。两者均在上升沿计数、低电平异步清零、低电平同步置数。<a href="https://www.ti.com/product/SN74LS161A" target="_blank" rel="noopener">TI 器件说明</a></p><div class="tableWrap"><table><thead><tr><th>按优先级检查</th><th>动作</th></tr></thead><tbody><tr><td>清零端为 0</td><td>立即变成 0000，无须时钟</td></tr><tr><td>清零无效，LD 为 0</td><td>下一上升沿装入 D₃…D₀</td></tr><tr><td>两控制端均为 1，EP=ET=1</td><td>上升沿加一</td></tr><tr><td>两控制端均为 1，任一使能为 0</td><td>保持</td></tr></tbody></table></div><div class="sourceFigure"><div data-fig="7.3.1"></div><small>看清反馈线接 LD，D₃…D₀ 接 0000。Q₃、Q₂、Q₁ 同为 1 时与非门输出为低。</small></div><details class="example"><summary>图中会出现状态 1110 吗？模为什么不是 14？</summary><div>1110 即 14，是第一次满足反馈的状态。LD 拉低后要等下一上升沿才置入 0000，故 14 保留一个周期。循环为 0→1→…→14→0，共 15 个状态。若置入 0001，稳态为 1～14，共 14 个状态。</div></details><h3>设计题，用 74LS161 实现模 6</h3><p>同步置数法让 0～5 都稳定出现。数据端接 0000，清零无效，两使能接高。5=0101，正常从 0 递增首次遇到 Q₂Q₀=11 即 5。将 Q₂、Q₀ 送与非门接 LD，下一沿装入 0。</p><p>异步清零法要检测 6=0110。令 LD 无效，Q₂、Q₁ 经与非门接清零端，出现 6 就立即回 0，6 不计作稳定状态。以上简化译码按从 0 起数的正常序列分析。</p><div class="interactive"><div class="controls"><label>模 <select id="modulus" onchange="countStep(0)"><option>6</option><option>9</option><option>10</option><option>14</option><option>15</option></select></label><label><input id="asyncReset" type="checkbox" onchange="countStep(0)"> 异步清零</label><button onclick="countStep(1)">下一拍 ↑</button><button onclick="countStep(0)">复位</button><b id="countOut"></b></div><div id="cycle" class="cycle"></div><div id="sense" class="formula"></div></div><details class="example"><summary>模 9 用同步置数回 0 与异步清零各检测哪个数？若用 74LS160 从 3 数到 9 后同步置 3，模为多少？</summary><div>同步检测 8=1000，异步检测 9=1001。后者在 9 出现时立即清零。由 3 数到 9 共 9−3+1=7 个状态。做完一定写出回到起点的箭头。</div></details></section></div></div><div id="bank" class="mode"><div class="hero"><h1>作业题库</h1><p>按作业、题型或关键词查找。标有“参考答案”的题依据题意推导或作答记录整理，其余采用作业给出的答案。</p></div><section><button hidden id="returnLesson" onclick="showMode('lesson')">← 返回当前讲义</button><div class="filter"><input id="search" placeholder="搜索题干、选项或答案"><select id="chapter"><option value="">全部作业</option></select><select id="type"><option value="">全部题型</option></select><select id="source"><option value="">全部来源</option><option value="doc">Word 截图补录</option><option value="web">网页作业</option><option value="ref">参考答案</option><option value="img">有图题</option><option value="todo">未掌握</option></select><button id="reset">清空筛选</button></div><div class="small" id="resultCount"></div><div id="questions"></div></section></div>
+<div class="guideHeading"><div class="eyebrow">数电　/　14 of 14</div><h2>74LS160、161 与任意进制</h2><p class="guideIntro">先数稳定状态，再决定反馈接清零端还是置数端。</p><div class="guideActions"><button onclick="practice('7.1')">练习 7.1 题库</button><button onclick="practice('7.2')">练习 7.2 题库</button><button onclick="practice('7.3')">练习 7.3 题库</button></div></div><section><h3>位数、模与同步</h3><p>n 位有 n 个二进制存储位，最多 2ⁿ 种状态。模 M 是一个循环内不同稳定状态的个数，至少需要满足 2ⁿ≥M 的 n。同步计数器各级共用时钟，异步计数器逐级传递。计数是否同步与清零是否同步是两件事。</p><p>74LS160 是四位十进制计数器，正常数 0～9。74LS161 是四位二进制计数器，正常数 0～15。两者均在上升沿计数、低电平异步清零、低电平同步置数。<a href="https://www.ti.com/product/SN74LS161A" target="_blank" rel="noopener">TI 器件说明</a></p><div class="tableWrap"><table><thead><tr><th>按优先级检查</th><th>动作</th></tr></thead><tbody><tr><td>清零端为 0</td><td>立即变成 0000，无须时钟</td></tr><tr><td>清零无效，LD 为 0</td><td>下一上升沿装入 D₃…D₀</td></tr><tr><td>两控制端均为 1，EP=ET=1</td><td>上升沿加一</td></tr><tr><td>两控制端均为 1，任一使能为 0</td><td>保持</td></tr></tbody></table></div><div class="sourceFigure"><div data-fig="7.3.1"></div><small>看清反馈线接 LD，D₃…D₀ 接 0000。Q₃、Q₂、Q₁ 同为 1 时与非门输出为低。</small></div><details class="example"><summary>图中会出现状态 1110 吗？模为什么不是 14？</summary><div>1110 即 14，是第一次满足反馈的状态。LD 拉低后要等下一上升沿才置入 0000，故 14 保留一个周期。循环为 0→1→…→14→0，共 15 个状态。若置入 0001，稳态为 1～14，共 14 个状态。</div></details><h3>设计题，用 74LS161 实现模 6</h3><p>同步置数法让 0～5 都稳定出现。数据端接 0000，清零无效，两使能接高。5=0101，正常从 0 递增首次遇到 Q₂Q₀=11 即 5。将 Q₂、Q₀ 送与非门接 LD，下一沿装入 0。</p><p>异步清零法要检测 6=0110。令 LD 无效，Q₂、Q₁ 经与非门接清零端，出现 6 就立即回 0，6 不计作稳定状态。以上简化译码按从 0 起数的正常序列分析。</p><div class="interactive"><div class="controls"><label>模 <select id="modulus" onchange="countStep(0)"><option>6</option><option>9</option><option>10</option><option>14</option><option>15</option></select></label><label><input id="asyncReset" type="checkbox" onchange="countStep(0)"> 异步清零</label><button onclick="countStep(1)">下一拍 ↑</button><button onclick="countStep(0)">复位</button><b id="countOut"></b></div><div id="cycle" class="cycle"></div><div id="sense" class="formula"></div></div><details class="example"><summary>模 9 用同步置数回 0 与异步清零各检测哪个数？若用 74LS160 从 3 数到 9 后同步置 3，模为多少？</summary><div>同步检测 8=1000，异步检测 9=1001。后者在 9 出现时立即清零。由 3 数到 9 共 9−3+1=7 个状态。做完一定写出回到起点的箭头。</div></details></section></div></div><div id="bank" class="mode"><div class="hero"><h1>作业题库</h1><p>196 道题均有分步解析。可按作业、题型或关键词查找。标有“参考答案”的题依据题意推导或作答记录整理，其余采用作业给出的答案。</p></div><section><button hidden id="returnLesson" onclick="showMode('lesson')">← 返回当前讲义</button><div class="filter"><input id="search" placeholder="搜索题干、选项、答案或解析"><select id="chapter"><option value="">全部作业</option></select><select id="type"><option value="">全部题型</option></select><select id="source"><option value="">全部来源</option><option value="doc">Word 截图补录</option><option value="web">网页作业</option><option value="ref">参考答案</option><option value="img">有图题</option><option value="todo">未掌握</option></select><button id="reset">清空筛选</button></div><div class="small" id="resultCount"></div><div id="questions"></div></section></div>
 <div id="plan" class="mode"><div class="hero"><h1>七天复习计划</h1><p>每天完成一个主题，再用题库检验。完成状态保存在当前浏览器。</p></div><section><div class="progress"><i id="planProgress"></i></div><div id="plans"></div></section></div>
 </main><dialog id="photo"><form method="dialog"><button>关闭大图 ×</button></form><img alt="题图详情"></dialog><div class="footer">电子技术期末复习站 · 题库来自课程作业整理</div>
 <script>
@@ -69,11 +101,77 @@ document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>showMode(b.dat
 const escapeText = str => String(str).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const hasImage = q => q.images.length || q.optionImages.length;
 const renderImage = (src,alt) => '<img loading="lazy" tabindex="0" role="button" src="'+src+'" alt="'+escapeText(alt)+'">';
+// Rectangular gate symbols. Each signal label follows the selected truth-table row.
+function traceDrawing(kind,values){
+  const high='#00765b',low='#475569';
+  const color=n=>values[n]?high:low;
+  const wire=(n,path)=>'<path d="'+path+'" stroke="'+color(n)+'" fill="none" stroke-width="2.4"/>';
+  const label=(n,x,y)=>'<text x="'+x+'" y="'+y+'" fill="'+color(n)+'">'+n+'='+values[n]+'</text>';
+  const gate=(x,y,s='&amp;',inv=true)=>'<g transform="translate('+x+' '+y+')"><rect x="0" y="-25" width="48" height="50" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/><text x="24" y="6" fill="#1e40af">'+s+'</text>'+(inv?'<circle cx="53" cy="0" r="5" stroke="#1e40af" stroke-width="2" fill="white"/>':'')+'</g>';
+  const svg=(title,h,d)=>'<div class="logicView"><strong>'+title+'</strong><svg role="img" aria-label="'+title+'" viewBox="0 0 360 '+h+'" font-family="system-ui,sans-serif" font-weight="600" font-size="16" text-anchor="middle">'+d+'</svg></div>';
+  if(kind==='digit'){
+    const paths=['M25 16H79','M86 23V65','M86 79V121','M79 128H25','M18 121V79','M18 65V23','M25 72H79'];
+    return '<svg class="digitView" aria-label="共阳极数码管亮段示意" role="img" viewBox="0 0 104 144">'+paths.map((d,i)=>'<path d="'+d+'" stroke="'+(values['abcdefg'[i]]==='0'?high:'#e1e8ef')+'" stroke-width="10" stroke-linecap="round"/>').join('')+'</svg>';
+  }
+  if(kind==='quality'||kind==='odd'){
+    const test=kind==='quality', [a,b,c,k]=test?['B','C','A','S']:['A','B','C','X'];
+    const first=svg(test?'普通门 · S = B + C，Y = AS':'异或门 · X = A ⊕ B，Y = X ⊕ C',135,
+      label(a,22,75)+label(b,22,101)+label(c,22,29)+
+      wire(a,'M44 69H78')+wire(b,'M44 95H78')+wire(c,'M44 23H200V46H232')+
+      gate(78,82,test?'≥1':'=1',false)+wire(k,'M126 82H187V72H232')+label(k,157,70)+
+      gate(232,59,test?'&amp;':'=1',false)+wire('Y','M280 59H314')+label('Y',336,65));
+    if(!test)return first;
+    return first+svg('全与非门 · 两处 A 接同一信号',166,
+      label('A',22,37)+label('B',22,63)+label('A',22,113)+label('C',22,139)+
+      wire('A','M44 31H78M44 107H78')+wire('B','M44 57H78')+wire('C','M44 133H78')+
+      gate(78,44)+gate(78,120)+wire('P','M136 44H196V69H232')+wire('Q','M136 120H196V95H232')+
+      label('P',165,32)+label('Q',165,108)+gate(232,82)+wire('Y','M290 82H314')+label('Y',336,88));
+  }
+  if(kind==='nand')return svg('与非门 · 实心点分支，空心圈取反',184,
+    label('A',20,85)+label('B',20,111)+wire('A','M40 79H62M50 79V27H169')+wire('B','M40 105H62M50 105V157H169')+
+    gate(62,92)+wire('P','M120 92H135V53H169M135 92V131H169')+label('P',164,98)+
+    gate(169,40)+gate(169,144)+wire('Q','M227 40H250V79H264')+wire('R','M227 144H250V105H264')+
+    label('Q',246,28)+label('R',246,167)+gate(264,92)+wire('Y','M322 92H351')+label('Y',337,80)+
+    '<circle cx="50" cy="79" r="3.6"/><circle cx="50" cy="105" r="3.6"/><circle cx="135" cy="92" r="3.6"/>');
+  return '';
+}
+function traceValues(t,i){
+  return Object.fromEntries(t.cols.map((c,j)=>[c,t.rows[i][j]]));
+}
+function renderAnalysisTable(q){
+  const t=q.analysisTable, interactive=['quality','odd','nand'].includes(t.kind);
+  const start=interactive?t.rows.findIndex(row=>row.at(-1)===1):0;
+  const content=t.rows.map((row,i)=>{
+    const selected=interactive?i===start:t.kind==='compare'&&q.number==i+1;
+    const radio=interactive?'<td><input aria-label="选择第 '+(i+1)+' 行" type="radio" name="row'+q.id+'" value="'+i+'" '+(selected?'checked':'')+'></td>':'';
+    return '<tr class="'+(selected?'chosen':'')+'">'+radio+row.map(v=>'<td>'+escapeText(v)+'</td>').join('')+'</tr>';
+  }).join('');
+  return '<figure class="calcBox" data-id="'+q.id+'"><figcaption>'+escapeText(t.title)+'</figcaption>'+
+    (interactive?'<small>点选真值表任意一行，对照图中各节点的 0 和 1。</small>':'')+
+    '<div class="calcGrid"><table aria-label="'+escapeText(t.title)+'"><thead><tr>'+(interactive?'<th>选</th>':'')+t.cols.map(c=>'<th scope="col">'+escapeText(c)+'</th>').join('')+'</tr></thead><tbody>'+content+
+    '</tbody></table><div class="traceView" aria-live="polite">'+traceDrawing(t.kind,traceValues(t,start))+'</div></div></figure>';
+}
+$('#questions').addEventListener('click',e=>{
+  const r=e.target.closest('.calcBox tbody tr');
+  if(r&&e.target.tagName!=='INPUT')r.querySelector('input')?.click();
+});
+$('#questions').addEventListener('change',e=>{
+  const box=e.target.closest('.calcBox');
+  if(!box)return;
+  const t=qs.find(q=>String(q.id)===box.dataset.id).analysisTable;
+  box.querySelectorAll('tbody tr').forEach(row=>row.classList.toggle('chosen',row===e.target.closest('tr')));
+  box.querySelector('.traceView').innerHTML=traceDrawing(t.kind,traceValues(t,Number(e.target.value)));
+});
+function renderExplanation(q){
+  if(!q.explanation)return q.note?'<p>'+escapeText(q.note)+'</p>':'';
+  return '<ol class="solutionSteps">'+q.explanation.map((s,i)=>'<li>'+escapeText(s)+(q.analysisTable?.after===i+1?renderAnalysisTable(q):'')+'</li>').join('')+'</ol>';
+}
+
 function renderQs(){
   const term=$('#search').value.trim().toLowerCase(), ch=$('#chapter').value, ty=$('#type').value, src=$('#source').value;
   const arr=qs.filter(q=>(!ch||q.chapter===ch)&&(!ty||q.type===ty)&&
     (!src||({doc:q.source,web:!q.source,ref:q.reference,img:hasImage(q),todo:!mastered[q.id]})[src])&&
-    (!term||[q.chapter,q.answer,q.stem,...q.options,q.note].join(' ').toLowerCase().includes(term)));
+    (!term||[q.chapter,q.answer,q.stem,...q.options,q.note,...(q.explanation||[])].join(' ').toLowerCase().includes(term)));
   $('#resultCount').textContent='显示 '+arr.length+' / '+qs.length+' 题';
   $('#questions').innerHTML=arr.map(q=>{
     const label=q.chapter+' · 第 '+q.number+' 题 · '+q.type;
@@ -83,8 +181,8 @@ function renderQs(){
     return '<article class="q"><div class="small">'+escapeText(label)+' · '+origin+
       (q.reference?' · <span class="flag">参考答案</span>':'')+(mastered[q.id]?' · <span class="marked">已掌握</span>':'')+
       '</div><div class="q-title">'+escapeText(q.stem)+'</div>'+imgs+'<div class="options">'+opts+
-      '</div><details class="answer"><summary>查看答案</summary><p><b>'+(q.reference?'参考答案　':'作业答案　')+escapeText(q.answer)+'</b></p>'+
-      (q.note?'<p>'+escapeText(q.note)+'</p>':'')+'<button onclick="master('+q.id+',this)">'+(mastered[q.id]?'取消掌握':'标记为已掌握')+'</button></details></article>'
+      '</div><details class="answer"><summary>查看答案与解析</summary><p><b>'+(q.reference?'参考答案　':'作业答案　')+escapeText(q.answer)+'</b></p>'+
+      renderExplanation(q)+'<button onclick="master('+q.id+',this)">'+(mastered[q.id]?'取消掌握':'标记为已掌握')+'</button></details></article>'
   }).join('')||'<p>没有匹配题目。</p>';
 }
 function master(i,b){
@@ -141,7 +239,7 @@ function mountGuide(){
   });
   $('#lesson').onclick=zoomImage;
   $('#lesson').onkeydown=e=>{if(e.key==='Enter')zoomImage(e)};
-  openUnit(0,false);if(location.hash==='#lesson')showMode('lesson');
+  openUnit(0,false);if(location.hash==='#lesson')showMode('lesson');else if(location.hash==='#bank')showMode('bank');
 }
 function graph(id,h,draw){
  $('#'+id).innerHTML='<svg role="img" aria-label="'+$('#'+id).dataset.label+'" viewBox="0 0 500 '+h+'" fill="none" stroke="#365b76" stroke-width="2" stroke-linejoin="round">'+draw+'</svg>'
