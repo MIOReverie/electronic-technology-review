@@ -10,7 +10,7 @@
 
 7.3 第 2 题的参考答案已由 9 更正为 8。原图反馈接 1 脚异步清零，1000 只短暂出现。可核对 [TI 的 74LS161A 器件说明](https://www.ti.com/product/SN74LS161A)。
 
-[在线复习讲义](https://mioreverie.github.io/electronic-technology-review/#lesson) 共 14 节，含示波器、逻辑门、表决器、数码管及计数器的交互练习。
+[知识点速记](https://mioreverie.github.io/electronic-technology-review/#lesson) 按基础、模电、数电整理为 14 个专题、67 个知识点，支持跨专题搜索与跳转到对应作业。展开“图解与例题”可看推导、24 道例题和交互练习。
 
 ## 题目分布
 
