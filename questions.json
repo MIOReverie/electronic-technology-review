@@ -1,0 +1,554 @@
+[
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "单选题",
+    "stem": "单相桥式整流电路在正常工作的情况下，当某一只管子突然开路时，则 。",
+    "options": [
+      "A. 引起电源短路",
+      "B. 成为半波整流",
+      "C. 仍为桥式整流电路",
+      "D. 以上均不对"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "单选题",
+    "stem": "单相半波整流电路接上电容滤波后 。",
+    "options": [
+      "A. 输出电压不变",
+      "B. 输出电压升高",
+      "C. 整流二极管承受的反向电压降低",
+      "D. 二极管导电时间变长"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "直流稳压电源是将 流电压转化为 流电压。（填交/直）",
+    "options": [],
+    "answer": "(1) 交；(2) 直",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "电子设备除用电池供电外，还采用市电（交流电网）供电，通过 、 、 和 后得到稳定的直流。",
+    "options": [],
+    "answer": "(1) 变压；变压器；变压电路；(2) 整流；整流器；整流电路；(3) 滤波；滤波器；滤波电路；(4) 稳压；稳压器；稳压电路",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "如图所示的桥式整流电容滤波电路，v2的有效值为20V，则 RL两端直流电压Vo 为（ ）V；当电容断开时，RL两端直流电压Vo为（ ）V。",
+    "options": [],
+    "answer": "(1) 24；24V；24v；(2) 18；18V；18v",
+    "images": [
+      "assets/a5b7f2db4dfa9079160ad3c1c5f3bf96.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "三端集成稳压器7805的输出电压是 V,7912的输出电压是 V。",
+    "options": [],
+    "answer": "(1) +5V；5；5V；(2) -12V；-12",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "7812的输出电压为 V，7905的输出电压为 V。",
+    "options": [],
+    "answer": "(1) 12；+12；12V；(2) -5；-5V",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "判断题",
+    "stem": "直流电和交流电都不分正负极。",
+    "options": [
+      "A. 对",
+      "B. 错"
+    ],
+    "answer": "错",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "单选题",
+    "stem": "下面哪个是稳压二极管的电路符号？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "A",
+    "images": [],
+    "optionImages": [
+      "assets/ea02d02c5ce7a88fb21f8ebc9b781d50.jpg",
+      "assets/e0a6622b8d4ea244c2288e55d61f6a39.jpg",
+      "assets/3922a0e074256d64fdb5992283271f7a.jpg",
+      "assets/4a650403c78cbd0a96d6644ddc6e3c34.jpg"
+    ]
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "单选题",
+    "stem": "稳压管的稳压区是其工作在 区。",
+    "options": [
+      "A. 正向导通",
+      "B. 正向死区",
+      "C. 反向截止",
+      "D. 反向击穿"
+    ],
+    "answer": "D",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "单选题",
+    "stem": "下图所示电路，硅稳压管Dz1的稳定电压为8V，Dz2的稳定电压为6V，正向管压降为0.7V，则输出电压Uo为 。",
+    "options": [
+      "A. 8V",
+      "B. 6V",
+      "C. 0.7V",
+      "D. 2V"
+    ],
+    "answer": "C",
+    "images": [
+      "assets/e4c795d1b47416606a7fec8109a348b0.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "填空题",
+    "stem": "电路如下图所示，输入直流电压VI=12V，稳压管的稳定电压VZ=5.1V，电路输出电压Vo= ，限流电阻R上的压降VR= 。",
+    "options": [],
+    "answer": "(1) 5.1V；(2) 6.9V",
+    "images": [
+      "assets/4174820b920816128809497a16c0f1cc.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "多选题",
+    "stem": "下列对发光二极管描述正确的是 。",
+    "options": [
+      "A. 加正、反向电压时都能发光",
+      "B. 是将电能转化为光能",
+      "C. 也可做为光电二极管使用",
+      "D. 英文缩写为LED"
+    ],
+    "answer": "BD",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.3 二极管-二极管应用",
+    "type": "填空题",
+    "stem": "二极管做开关使用时，导通时相当于开关 （填断开/闭合），截止时相当于开关 （填断开/闭合）。",
+    "options": [],
+    "answer": "(1) 闭合；(2) 断开",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.3 二极管-二极管应用",
+    "type": "填空题",
+    "stem": "电路如图所示，设二极管均为理想元件，其中E=6V。当输入电压ui=3V时，u0= ；当输入电压ui=7V时，u0= 。",
+    "options": [],
+    "answer": "(1) 3V；3；(2) 6V；6",
+    "images": [
+      "assets/8efc5beb77cf51c698cd2e7514a12ef9.png"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "下图所示的电路中，二极管导通还是截止？ 。如果二极管为硅二极管，计算电流I= mA，如果二极管为理想二极管，计算电流I= mA。",
+    "options": [],
+    "answer": "(1) 导通；(2) 3.3；3.3mA；(3) 4；4mA",
+    "images": [
+      "assets/a2617b501a3066ac7e53c8060c04a9b0.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "电路如下图所示，所有二极管均为理想元件，分析电路回答以下问题：(1)D1、D2、D3的工作状态各是导通还是截止?D1 ；D2 ；D3 ；（填导通/截止） (2)A点的电位是 V； (3)电阻R上的电压是 V。",
+    "options": [],
+    "answer": "(1) 导通；(2) 截止；(3) 截止；(4) 0；0V；(5) 12V；12",
+    "images": [
+      "assets/363fe43cbfed6f0a51f8805b633e2922.png"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "电路如图所示，设二极管均为理想元件，其中E=5V。当输入电压ui=4V时，u0= ；当输入电压ui=6V时，u0= 。",
+    "options": [],
+    "answer": "(1) 4V；4；(2) 5V；5",
+    "images": [
+      "assets/8efc5beb77cf51c698cd2e7514a12ef9.png"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
+    "options": [],
+    "answer": "(1) -1.3V；-1.3",
+    "images": [
+      "assets/f4137df092a88dfaf6c52deba4058e95.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "下面哪个器件是二极管？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "C",
+    "images": [],
+    "optionImages": [
+      "assets/babeb78752394d9582b4aeff84e1cba5.jpg",
+      "assets/9df3840eeefc9286af5477a8a680c23b.jpg",
+      "assets/a2d5c6fde0a243de21e54148a04d0b26.jpg",
+      "assets/3eb851cd90708dc1a183f759d34c5501.jpg"
+    ]
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "下面哪个是二极管的电路符号？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "D",
+    "images": [],
+    "optionImages": [
+      "assets/455b7a733a8278a7df1b045637c0ca11.jpg",
+      "assets/a9a1389506c32b9683c5e2968dc41564.jpg",
+      "assets/29b6c2f05d8f08fd5eea67ee55246e62.jpg",
+      "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
+    ]
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "如图所示的二极管，哪个引脚是负极？",
+    "options": [
+      "A. 1",
+      "B. 2"
+    ],
+    "answer": "B",
+    "images": [
+      "assets/f5ec8f66f3d9d26eaee232b7b537d763.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "数字万用表的红表笔对应的是内部电池的哪一极？",
+    "options": [
+      "A. 正",
+      "B. 负"
+    ],
+    "answer": "A",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "二极管的单向导电性指的是 。",
+    "options": [
+      "A. 正向死区和正向导通区",
+      "B. 正向导通区和反向截止区",
+      "C. 正向死区和反向截止区",
+      "D. 正向导通区和反向击穿区"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "多选题",
+    "stem": "半导体的材料有哪些？",
+    "options": [
+      "A. 金",
+      "B. 硅",
+      "C. 锗",
+      "D. 塑料"
+    ],
+    "answer": "BC",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "多选题",
+    "stem": "以下说法正确的是：",
+    "options": [
+      "A. 硅的死区电压为0.1V；锗的死区电压为0.5V",
+      "B. 硅的死区电压为0.5V；锗的死区电压为0.1V",
+      "C. 硅的导通电压为0.7V；锗的导通电压为0.3V",
+      "D. 硅的导通电压为0.3V；锗的导通电压为0.7V"
+    ],
+    "answer": "BC",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "二极管最主要的特性是 。",
+    "options": [],
+    "answer": "(1) 单向导电性；单向导电；单方向导电性；单方向导电",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
+    "options": [],
+    "answer": "(1) 1.3V；1.3；1.3伏特；1.3伏",
+    "images": [
+      "assets/35f52e17a3e1b0e3ebd33e58b4bb0e50.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
+    "options": [],
+    "answer": "(1) 0V；0；0伏；0伏特",
+    "images": [
+      "assets/ce12d972879fb17aa1edf0d9e67aeb04.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "二极管有四种工作状态， 区， 区， 区和 区。",
+    "options": [],
+    "answer": "(1) 正向死区；正向死；(2) 正向导通区；正向导通；(3) 反向截止区；反向截止；(4) 反向击穿区；反向击穿",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "在高频、小功率、开关电路中一般采用 （面/点）接触型的二极管。",
+    "options": [],
+    "answer": "(1) 点",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "二极管的特性曲线是 （线性/非线性）。",
+    "options": [],
+    "answer": "(1) 非线性",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "下面哪个器件是电阻？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "A",
+    "images": [],
+    "optionImages": [
+      "assets/3f63f07e96092fd19874c477e74ed326.jpg",
+      "assets/a1f30c352a125c95a741ae51fe5af2eb.jpg",
+      "assets/6cfd2b23de0b64710cf35d055bf487ec.jpg",
+      "assets/6cfd2b23de0b64710cf35d055bf487ec.jpg"
+    ]
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "下面哪个是电阻的电路符号？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "C",
+    "images": [],
+    "optionImages": [
+      "assets/455b7a733a8278a7df1b045637c0ca11.jpg",
+      "assets/cc8f240f2a589e807c442fbc0c50093c.jpg",
+      "assets/e96d874091fdbb70d5c179f77103408d.jpg",
+      "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
+    ]
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "下面哪个是电阻的单位？",
+    "options": [
+      "A. F（法拉）",
+      "B. Ω（欧姆）",
+      "C. Hz（赫兹）",
+      "D. A（安培）"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "下面哪个器件是电容？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": [
+      "assets/3f63f07e96092fd19874c477e74ed326.jpg",
+      "assets/a1f30c352a125c95a741ae51fe5af2eb.jpg",
+      "assets/6cfd2b23de0b64710cf35d055bf487ec.jpg",
+      "assets/a0bd74935ee73858fcbf5ac484a2d3b3.jpg"
+    ]
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "下面哪个是电容的电路符号？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": [
+      "assets/455b7a733a8278a7df1b045637c0ca11.jpg",
+      "assets/cc8f240f2a589e807c442fbc0c50093c.jpg",
+      "assets/e96d874091fdbb70d5c179f77103408d.jpg",
+      "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
+    ]
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "下面哪个是电容的单位？",
+    "options": [
+      "A. F（法拉）",
+      "B. Ω（欧姆）",
+      "C. Hz（赫兹）",
+      "D. A（安培）"
+    ],
+    "answer": "A",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "单选题",
+    "stem": "“棕 棕 橙 金 棕”的电阻阻值是 。",
+    "options": [
+      "A. 113±5%Ω",
+      "B. 113±1%Ω",
+      "C. 11.3±5%Ω",
+      "D. 11.3±1%Ω"
+    ],
+    "answer": "D",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "多选题",
+    "stem": "电阻的阻值采用哪些方法可以得到？",
+    "options": [
+      "A. 用万用表测量",
+      "B. 用直尺测量",
+      "C. 用示波器测量",
+      "D. 采用色环法读数"
+    ],
+    "answer": "AD",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "填空题",
+    "stem": "电容在直流电路中相当于 路（断/短），电容起 （隔/通）直 （隔/通）交。 电感在直流电路中相当于 路（断/短），电感起 （隔/通）直 （隔/通）交。",
+    "options": [],
+    "answer": "(1) 断；断路；(2) 隔；隔直；(3) 通；通交；(4) 短；短路；(5) 通；(6) 隔",
+    "images": [],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "填空题",
+    "stem": "图中电解电容的电容量为 。",
+    "options": [],
+    "answer": "(1) 3300μF；3300微法；3300uf；3300uF；3.3mF；3.3毫法；0.0033F；3.3*10^-3F",
+    "images": [
+      "assets/b6136b809cfadca082db92f8c587e8d7.jpg"
+    ],
+    "optionImages": []
+  },
+  {
+    "chapter": "1.1 常用的元器件识别",
+    "type": "填空题",
+    "stem": "下图所示的电容是 μF。",
+    "options": [],
+    "answer": "(1) 0.1；10^-1；0.1μF；0.1微法；0.1uF",
+    "images": [
+      "assets/67085c35e993333a79ea1a617b42e66e"
+    ],
+    "optionImages": []
+  }
+]
