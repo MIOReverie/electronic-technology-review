@@ -1,394 +1,5 @@
 [
   {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "单选题",
-    "stem": "单相桥式整流电路在正常工作的情况下，当某一只管子突然开路时，则 。",
-    "options": [
-      "A. 引起电源短路",
-      "B. 成为半波整流",
-      "C. 仍为桥式整流电路",
-      "D. 以上均不对"
-    ],
-    "answer": "B",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "单选题",
-    "stem": "单相半波整流电路接上电容滤波后 。",
-    "options": [
-      "A. 输出电压不变",
-      "B. 输出电压升高",
-      "C. 整流二极管承受的反向电压降低",
-      "D. 二极管导电时间变长"
-    ],
-    "answer": "B",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "填空题",
-    "stem": "直流稳压电源是将 流电压转化为 流电压。（填交/直）",
-    "options": [],
-    "answer": "(1) 交；(2) 直",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "填空题",
-    "stem": "电子设备除用电池供电外，还采用市电（交流电网）供电，通过 、 、 和 后得到稳定的直流。",
-    "options": [],
-    "answer": "(1) 变压；变压器；变压电路；(2) 整流；整流器；整流电路；(3) 滤波；滤波器；滤波电路；(4) 稳压；稳压器；稳压电路",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "填空题",
-    "stem": "如图所示的桥式整流电容滤波电路，v2的有效值为20V，则 RL两端直流电压Vo 为（ ）V；当电容断开时，RL两端直流电压Vo为（ ）V。",
-    "options": [],
-    "answer": "(1) 24；24V；24v；(2) 18；18V；18v",
-    "images": [
-      "assets/a5b7f2db4dfa9079160ad3c1c5f3bf96.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "填空题",
-    "stem": "三端集成稳压器7805的输出电压是 V,7912的输出电压是 V。",
-    "options": [],
-    "answer": "(1) +5V；5；5V；(2) -12V；-12",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "填空题",
-    "stem": "7812的输出电压为 V，7905的输出电压为 V。",
-    "options": [],
-    "answer": "(1) 12；+12；12V；(2) -5；-5V",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.5 直流稳压电源的组成",
-    "type": "判断题",
-    "stem": "直流电和交流电都不分正负极。",
-    "options": [
-      "A. 对",
-      "B. 错"
-    ],
-    "answer": "错",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.4 二极管-特殊二极管",
-    "type": "单选题",
-    "stem": "下面哪个是稳压二极管的电路符号？",
-    "options": [
-      "A.",
-      "B.",
-      "C.",
-      "D."
-    ],
-    "answer": "A",
-    "images": [],
-    "optionImages": [
-      "assets/ea02d02c5ce7a88fb21f8ebc9b781d50.jpg",
-      "assets/e0a6622b8d4ea244c2288e55d61f6a39.jpg",
-      "assets/3922a0e074256d64fdb5992283271f7a.jpg",
-      "assets/4a650403c78cbd0a96d6644ddc6e3c34.jpg"
-    ]
-  },
-  {
-    "chapter": "2.4 二极管-特殊二极管",
-    "type": "单选题",
-    "stem": "稳压管的稳压区是其工作在 区。",
-    "options": [
-      "A. 正向导通",
-      "B. 正向死区",
-      "C. 反向截止",
-      "D. 反向击穿"
-    ],
-    "answer": "D",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.4 二极管-特殊二极管",
-    "type": "单选题",
-    "stem": "下图所示电路，硅稳压管Dz1的稳定电压为8V，Dz2的稳定电压为6V，正向管压降为0.7V，则输出电压Uo为 。",
-    "options": [
-      "A. 8V",
-      "B. 6V",
-      "C. 0.7V",
-      "D. 2V"
-    ],
-    "answer": "C",
-    "images": [
-      "assets/e4c795d1b47416606a7fec8109a348b0.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.4 二极管-特殊二极管",
-    "type": "填空题",
-    "stem": "电路如下图所示，输入直流电压VI=12V，稳压管的稳定电压VZ=5.1V，电路输出电压Vo= ，限流电阻R上的压降VR= 。",
-    "options": [],
-    "answer": "(1) 5.1V；(2) 6.9V",
-    "images": [
-      "assets/4174820b920816128809497a16c0f1cc.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.4 二极管-特殊二极管",
-    "type": "多选题",
-    "stem": "下列对发光二极管描述正确的是 。",
-    "options": [
-      "A. 加正、反向电压时都能发光",
-      "B. 是将电能转化为光能",
-      "C. 也可做为光电二极管使用",
-      "D. 英文缩写为LED"
-    ],
-    "answer": "BD",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.3 二极管-二极管应用",
-    "type": "填空题",
-    "stem": "二极管做开关使用时，导通时相当于开关 （填断开/闭合），截止时相当于开关 （填断开/闭合）。",
-    "options": [],
-    "answer": "(1) 闭合；(2) 断开",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.3 二极管-二极管应用",
-    "type": "填空题",
-    "stem": "电路如图所示，设二极管均为理想元件，其中E=6V。当输入电压ui=3V时，u0= ；当输入电压ui=7V时，u0= 。",
-    "options": [],
-    "answer": "(1) 3V；3；(2) 6V；6",
-    "images": [
-      "assets/8efc5beb77cf51c698cd2e7514a12ef9.png"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.2 二极管的分析",
-    "type": "填空题",
-    "stem": "下图所示的电路中，二极管导通还是截止？ 。如果二极管为硅二极管，计算电流I= mA，如果二极管为理想二极管，计算电流I= mA。",
-    "options": [],
-    "answer": "(1) 导通；(2) 3.3；3.3mA；(3) 4；4mA",
-    "images": [
-      "assets/a2617b501a3066ac7e53c8060c04a9b0.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.2 二极管的分析",
-    "type": "填空题",
-    "stem": "电路如下图所示，所有二极管均为理想元件，分析电路回答以下问题：(1)D1、D2、D3的工作状态各是导通还是截止?D1 ；D2 ；D3 ；（填导通/截止） (2)A点的电位是 V； (3)电阻R上的电压是 V。",
-    "options": [],
-    "answer": "(1) 导通；(2) 截止；(3) 截止；(4) 0；0V；(5) 12V；12",
-    "images": [
-      "assets/363fe43cbfed6f0a51f8805b633e2922.png"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.2 二极管的分析",
-    "type": "填空题",
-    "stem": "电路如图所示，设二极管均为理想元件，其中E=5V。当输入电压ui=4V时，u0= ；当输入电压ui=6V时，u0= 。",
-    "options": [],
-    "answer": "(1) 4V；4；(2) 5V；5",
-    "images": [
-      "assets/8efc5beb77cf51c698cd2e7514a12ef9.png"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.2 二极管的分析",
-    "type": "填空题",
-    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
-    "options": [],
-    "answer": "(1) -1.3V；-1.3",
-    "images": [
-      "assets/f4137df092a88dfaf6c52deba4058e95.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "单选题",
-    "stem": "下面哪个器件是二极管？",
-    "options": [
-      "A.",
-      "B.",
-      "C.",
-      "D."
-    ],
-    "answer": "C",
-    "images": [],
-    "optionImages": [
-      "assets/babeb78752394d9582b4aeff84e1cba5.jpg",
-      "assets/9df3840eeefc9286af5477a8a680c23b.jpg",
-      "assets/a2d5c6fde0a243de21e54148a04d0b26.jpg",
-      "assets/3eb851cd90708dc1a183f759d34c5501.jpg"
-    ]
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "单选题",
-    "stem": "下面哪个是二极管的电路符号？",
-    "options": [
-      "A.",
-      "B.",
-      "C.",
-      "D."
-    ],
-    "answer": "D",
-    "images": [],
-    "optionImages": [
-      "assets/455b7a733a8278a7df1b045637c0ca11.jpg",
-      "assets/a9a1389506c32b9683c5e2968dc41564.jpg",
-      "assets/29b6c2f05d8f08fd5eea67ee55246e62.jpg",
-      "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
-    ]
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "单选题",
-    "stem": "如图所示的二极管，哪个引脚是负极？",
-    "options": [
-      "A. 1",
-      "B. 2"
-    ],
-    "answer": "B",
-    "images": [
-      "assets/f5ec8f66f3d9d26eaee232b7b537d763.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "单选题",
-    "stem": "数字万用表的红表笔对应的是内部电池的哪一极？",
-    "options": [
-      "A. 正",
-      "B. 负"
-    ],
-    "answer": "A",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "单选题",
-    "stem": "二极管的单向导电性指的是 。",
-    "options": [
-      "A. 正向死区和正向导通区",
-      "B. 正向导通区和反向截止区",
-      "C. 正向死区和反向截止区",
-      "D. 正向导通区和反向击穿区"
-    ],
-    "answer": "B",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "多选题",
-    "stem": "半导体的材料有哪些？",
-    "options": [
-      "A. 金",
-      "B. 硅",
-      "C. 锗",
-      "D. 塑料"
-    ],
-    "answer": "BC",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "多选题",
-    "stem": "以下说法正确的是：",
-    "options": [
-      "A. 硅的死区电压为0.1V；锗的死区电压为0.5V",
-      "B. 硅的死区电压为0.5V；锗的死区电压为0.1V",
-      "C. 硅的导通电压为0.7V；锗的导通电压为0.3V",
-      "D. 硅的导通电压为0.3V；锗的导通电压为0.7V"
-    ],
-    "answer": "BC",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "填空题",
-    "stem": "二极管最主要的特性是 。",
-    "options": [],
-    "answer": "(1) 单向导电性；单向导电；单方向导电性；单方向导电",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "填空题",
-    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
-    "options": [],
-    "answer": "(1) 1.3V；1.3；1.3伏特；1.3伏",
-    "images": [
-      "assets/35f52e17a3e1b0e3ebd33e58b4bb0e50.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "填空题",
-    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
-    "options": [],
-    "answer": "(1) 0V；0；0伏；0伏特",
-    "images": [
-      "assets/ce12d972879fb17aa1edf0d9e67aeb04.jpg"
-    ],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "填空题",
-    "stem": "二极管有四种工作状态， 区， 区， 区和 区。",
-    "options": [],
-    "answer": "(1) 正向死区；正向死；(2) 正向导通区；正向导通；(3) 反向截止区；反向截止；(4) 反向击穿区；反向击穿",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "填空题",
-    "stem": "在高频、小功率、开关电路中一般采用 （面/点）接触型的二极管。",
-    "options": [],
-    "answer": "(1) 点",
-    "images": [],
-    "optionImages": []
-  },
-  {
-    "chapter": "2.1 二极管的识别、特性与检测",
-    "type": "填空题",
-    "stem": "二极管的特性曲线是 （线性/非线性）。",
-    "options": [],
-    "answer": "(1) 非线性",
-    "images": [],
-    "optionImages": []
-  },
-  {
     "chapter": "1.1 常用的元器件识别",
     "type": "单选题",
     "stem": "下面哪个器件是电阻？",
@@ -405,7 +16,9 @@
       "assets/a1f30c352a125c95a741ae51fe5af2eb.jpg",
       "assets/6cfd2b23de0b64710cf35d055bf487ec.jpg",
       "assets/6cfd2b23de0b64710cf35d055bf487ec.jpg"
-    ]
+    ],
+    "number": 1,
+    "id": 32
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -424,7 +37,9 @@
       "assets/cc8f240f2a589e807c442fbc0c50093c.jpg",
       "assets/e96d874091fdbb70d5c179f77103408d.jpg",
       "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
-    ]
+    ],
+    "number": 2,
+    "id": 33
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -438,7 +53,9 @@
     ],
     "answer": "B",
     "images": [],
-    "optionImages": []
+    "optionImages": [],
+    "number": 3,
+    "id": 34
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -457,7 +74,9 @@
       "assets/a1f30c352a125c95a741ae51fe5af2eb.jpg",
       "assets/6cfd2b23de0b64710cf35d055bf487ec.jpg",
       "assets/a0bd74935ee73858fcbf5ac484a2d3b3.jpg"
-    ]
+    ],
+    "number": 4,
+    "id": 35
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -476,7 +95,9 @@
       "assets/cc8f240f2a589e807c442fbc0c50093c.jpg",
       "assets/e96d874091fdbb70d5c179f77103408d.jpg",
       "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
-    ]
+    ],
+    "number": 5,
+    "id": 36
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -490,7 +111,9 @@
     ],
     "answer": "A",
     "images": [],
-    "optionImages": []
+    "optionImages": [],
+    "number": 6,
+    "id": 37
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -504,7 +127,9 @@
     ],
     "answer": "D",
     "images": [],
-    "optionImages": []
+    "optionImages": [],
+    "number": 7,
+    "id": 38
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -518,7 +143,9 @@
     ],
     "answer": "AD",
     "images": [],
-    "optionImages": []
+    "optionImages": [],
+    "number": 8,
+    "id": 39
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -527,7 +154,9 @@
     "options": [],
     "answer": "(1) 断；断路；(2) 隔；隔直；(3) 通；通交；(4) 短；短路；(5) 通；(6) 隔",
     "images": [],
-    "optionImages": []
+    "optionImages": [],
+    "number": 9,
+    "id": 40
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -538,7 +167,9 @@
     "images": [
       "assets/b6136b809cfadca082db92f8c587e8d7.jpg"
     ],
-    "optionImages": []
+    "optionImages": [],
+    "number": 10,
+    "id": 41
   },
   {
     "chapter": "1.1 常用的元器件识别",
@@ -547,8 +178,2876 @@
     "options": [],
     "answer": "(1) 0.1；10^-1；0.1μF；0.1微法；0.1uF",
     "images": [
-      "assets/67085c35e993333a79ea1a617b42e66e"
+      "assets/67085c35e993333a79ea1a617b42e66e.jpg"
     ],
-    "optionImages": []
+    "optionImages": [],
+    "number": 11,
+    "id": 42
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "下面哪个器件是二极管？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "C",
+    "images": [],
+    "optionImages": [
+      "assets/babeb78752394d9582b4aeff84e1cba5.jpg",
+      "assets/9df3840eeefc9286af5477a8a680c23b.jpg",
+      "assets/a2d5c6fde0a243de21e54148a04d0b26.jpg",
+      "assets/3eb851cd90708dc1a183f759d34c5501.jpg"
+    ],
+    "number": 1,
+    "id": 19
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "下面哪个是二极管的电路符号？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "D",
+    "images": [],
+    "optionImages": [
+      "assets/455b7a733a8278a7df1b045637c0ca11.jpg",
+      "assets/a9a1389506c32b9683c5e2968dc41564.jpg",
+      "assets/29b6c2f05d8f08fd5eea67ee55246e62.jpg",
+      "assets/55aa9fe7da1c2ce9a3fcd3a67bd5f499.jpg"
+    ],
+    "number": 2,
+    "id": 20
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "如图所示的二极管，哪个引脚是负极？",
+    "options": [
+      "A. 1",
+      "B. 2"
+    ],
+    "answer": "B",
+    "images": [
+      "assets/f5ec8f66f3d9d26eaee232b7b537d763.jpg"
+    ],
+    "optionImages": [],
+    "number": 3,
+    "id": 21,
+    "note": "靠近阴极标志色环的一端为负极。"
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "数字万用表的红表笔对应的是内部电池的哪一极？",
+    "options": [
+      "A. 正",
+      "B. 负"
+    ],
+    "answer": "A",
+    "images": [],
+    "optionImages": [],
+    "number": 4,
+    "id": 22
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "单选题",
+    "stem": "二极管的单向导电性指的是 。",
+    "options": [
+      "A. 正向死区和正向导通区",
+      "B. 正向导通区和反向截止区",
+      "C. 正向死区和反向截止区",
+      "D. 正向导通区和反向击穿区"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": [],
+    "number": 5,
+    "id": 23
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "多选题",
+    "stem": "半导体的材料有哪些？",
+    "options": [
+      "A. 金",
+      "B. 硅",
+      "C. 锗",
+      "D. 塑料"
+    ],
+    "answer": "BC",
+    "images": [],
+    "optionImages": [],
+    "number": 6,
+    "id": 24
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "多选题",
+    "stem": "以下说法正确的是：",
+    "options": [
+      "A. 硅的死区电压为0.1V；锗的死区电压为0.5V",
+      "B. 硅的死区电压为0.5V；锗的死区电压为0.1V",
+      "C. 硅的导通电压为0.7V；锗的导通电压为0.3V",
+      "D. 硅的导通电压为0.3V；锗的导通电压为0.7V"
+    ],
+    "answer": "BC",
+    "images": [],
+    "optionImages": [],
+    "number": 7,
+    "id": 25
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "二极管最主要的特性是 。",
+    "options": [],
+    "answer": "(1) 单向导电性；单向导电；单方向导电性；单方向导电",
+    "images": [],
+    "optionImages": [],
+    "number": 8,
+    "id": 26
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
+    "options": [],
+    "answer": "(1) 1.3V；1.3；1.3伏特；1.3伏",
+    "images": [
+      "assets/35f52e17a3e1b0e3ebd33e58b4bb0e50.jpg"
+    ],
+    "optionImages": [],
+    "number": 9,
+    "id": 27,
+    "note": "电源为 2 V，二极管正向导通，负载电压为 2−0.7=1.3 V。"
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
+    "options": [],
+    "answer": "(1) 0V；0；0伏；0伏特",
+    "images": [
+      "assets/ce12d972879fb17aa1edf0d9e67aeb04.jpg"
+    ],
+    "optionImages": [],
+    "number": 10,
+    "id": 28,
+    "note": "二极管反偏，负载电流为 0，电阻两端电压为 0。"
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "二极管有四种工作状态， 区， 区， 区和 区。",
+    "options": [],
+    "answer": "(1) 正向死区；正向死；(2) 正向导通区；正向导通；(3) 反向截止区；反向截止；(4) 反向击穿区；反向击穿",
+    "images": [],
+    "optionImages": [],
+    "number": 11,
+    "id": 29
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "在高频、小功率、开关电路中一般采用 （面/点）接触型的二极管。",
+    "options": [],
+    "answer": "(1) 点",
+    "images": [],
+    "optionImages": [],
+    "number": 12,
+    "id": 30
+  },
+  {
+    "chapter": "2.1 二极管的识别、特性与检测",
+    "type": "填空题",
+    "stem": "二极管的特性曲线是 （线性/非线性）。",
+    "options": [],
+    "answer": "(1) 非线性",
+    "images": [],
+    "optionImages": [],
+    "number": 13,
+    "id": 31
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "下图所示的电路中，二极管导通还是截止？ 。如果二极管为硅二极管，计算电流I= mA，如果二极管为理想二极管，计算电流I= mA。",
+    "options": [],
+    "answer": "(1) 导通；(2) 3.3；3.3mA；(3) 4；4mA",
+    "images": [
+      "assets/a2617b501a3066ac7e53c8060c04a9b0.jpg"
+    ],
+    "optionImages": [],
+    "number": 1,
+    "id": 15
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "电路如下图所示，所有二极管均为理想元件，分析电路回答以下问题：(1)D1、D2、D3的工作状态各是导通还是截止?D1 ；D2 ；D3 ；（填导通/截止） (2)A点的电位是 V； (3)电阻R上的电压是 V。",
+    "options": [],
+    "answer": "(1) 导通；(2) 截止；(3) 截止；(4) 0；0V；(5) 12V；12",
+    "images": [
+      "assets/363fe43cbfed6f0a51f8805b633e2922.png"
+    ],
+    "optionImages": [],
+    "number": 2,
+    "id": 16
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "电路如图所示，设二极管均为理想元件，其中E=5V。当输入电压ui=4V时，u0= ；当输入电压ui=6V时，u0= 。",
+    "options": [],
+    "answer": "(1) 4V；4；(2) 5V；5",
+    "images": [
+      "assets/8efc5beb77cf51c698cd2e7514a12ef9.png"
+    ],
+    "optionImages": [],
+    "number": 3,
+    "id": 17
+  },
+  {
+    "chapter": "2.2 二极管的分析",
+    "type": "填空题",
+    "stem": "设二极管导通电压为0.7V，下图所示电路的输出电压值为 。",
+    "options": [],
+    "answer": "(1) -1.3V；-1.3",
+    "images": [
+      "assets/f4137df092a88dfaf6c52deba4058e95.jpg"
+    ],
+    "optionImages": [],
+    "number": 4,
+    "id": 18
+  },
+  {
+    "chapter": "2.3 二极管-二极管应用",
+    "type": "填空题",
+    "stem": "二极管做开关使用时，导通时相当于开关 （填断开/闭合），截止时相当于开关 （填断开/闭合）。",
+    "options": [],
+    "answer": "(1) 闭合；(2) 断开",
+    "images": [],
+    "optionImages": [],
+    "number": 1,
+    "id": 13
+  },
+  {
+    "chapter": "2.3 二极管-二极管应用",
+    "type": "填空题",
+    "stem": "电路如图所示，设二极管均为理想元件，其中E=6V。当输入电压ui=3V时，u0= ；当输入电压ui=7V时，u0= 。",
+    "options": [],
+    "answer": "(1) 3V；3；(2) 6V；6",
+    "images": [
+      "assets/8efc5beb77cf51c698cd2e7514a12ef9.png"
+    ],
+    "optionImages": [],
+    "number": 2,
+    "id": 14
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "单选题",
+    "stem": "下面哪个是稳压二极管的电路符号？",
+    "options": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+    ],
+    "answer": "A",
+    "images": [],
+    "optionImages": [
+      "assets/ea02d02c5ce7a88fb21f8ebc9b781d50.jpg",
+      "assets/e0a6622b8d4ea244c2288e55d61f6a39.jpg",
+      "assets/3922a0e074256d64fdb5992283271f7a.jpg",
+      "assets/4a650403c78cbd0a96d6644ddc6e3c34.jpg"
+    ],
+    "number": 1,
+    "id": 8
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "单选题",
+    "stem": "稳压管的稳压区是其工作在 区。",
+    "options": [
+      "A. 正向导通",
+      "B. 正向死区",
+      "C. 反向截止",
+      "D. 反向击穿"
+    ],
+    "answer": "D",
+    "images": [],
+    "optionImages": [],
+    "number": 2,
+    "id": 9
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "单选题",
+    "stem": "下图所示电路，硅稳压管Dz1的稳定电压为8V，Dz2的稳定电压为6V，正向管压降为0.7V，则输出电压Uo为 。",
+    "options": [
+      "A. 8V",
+      "B. 6V",
+      "C. 0.7V",
+      "D. 2V"
+    ],
+    "answer": "C",
+    "images": [
+      "assets/e4c795d1b47416606a7fec8109a348b0.jpg"
+    ],
+    "optionImages": [],
+    "number": 3,
+    "id": 10
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "填空题",
+    "stem": "电路如下图所示，输入直流电压VI=12V，稳压管的稳定电压VZ=5.1V，电路输出电压Vo= ，限流电阻R上的压降VR= 。",
+    "options": [],
+    "answer": "(1) 5.1V；(2) 6.9V",
+    "images": [
+      "assets/4174820b920816128809497a16c0f1cc.jpg"
+    ],
+    "optionImages": [],
+    "number": 4,
+    "id": 11
+  },
+  {
+    "chapter": "2.4 二极管-特殊二极管",
+    "type": "多选题",
+    "stem": "下列对发光二极管描述正确的是 。",
+    "options": [
+      "A. 加正、反向电压时都能发光",
+      "B. 是将电能转化为光能",
+      "C. 也可做为光电二极管使用",
+      "D. 英文缩写为LED"
+    ],
+    "answer": "BD",
+    "images": [],
+    "optionImages": [],
+    "number": 5,
+    "id": 12
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "单选题",
+    "stem": "单相桥式整流电路在正常工作的情况下，当某一只管子突然开路时，则 。",
+    "options": [
+      "A. 引起电源短路",
+      "B. 成为半波整流",
+      "C. 仍为桥式整流电路",
+      "D. 以上均不对"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": [],
+    "number": 1,
+    "id": 0
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "单选题",
+    "stem": "单相半波整流电路接上电容滤波后 。",
+    "options": [
+      "A. 输出电压不变",
+      "B. 输出电压升高",
+      "C. 整流二极管承受的反向电压降低",
+      "D. 二极管导电时间变长"
+    ],
+    "answer": "B",
+    "images": [],
+    "optionImages": [],
+    "number": 2,
+    "id": 1
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "直流稳压电源是将 流电压转化为 流电压。（填交/直）",
+    "options": [],
+    "answer": "(1) 交；(2) 直",
+    "images": [],
+    "optionImages": [],
+    "number": 3,
+    "id": 2
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "电子设备除用电池供电外，还采用市电（交流电网）供电，通过 、 、 和 后得到稳定的直流。",
+    "options": [],
+    "answer": "(1) 变压；变压器；变压电路；(2) 整流；整流器；整流电路；(3) 滤波；滤波器；滤波电路；(4) 稳压；稳压器；稳压电路",
+    "images": [],
+    "optionImages": [],
+    "number": 4,
+    "id": 3
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "如图所示的桥式整流电容滤波电路，v2的有效值为20V，则 RL两端直流电压Vo 为（ ）V；当电容断开时，RL两端直流电压Vo为（ ）V。",
+    "options": [],
+    "answer": "(1) 24；24V；24v；(2) 18；18V；18v",
+    "images": [
+      "assets/a5b7f2db4dfa9079160ad3c1c5f3bf96.jpg"
+    ],
+    "optionImages": [],
+    "number": 5,
+    "id": 4,
+    "note": "桥式整流并联电容滤波约为 1.2×20=24 V，断开电容后约为 0.9×20=18 V。"
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "三端集成稳压器7805的输出电压是 V,7912的输出电压是 V。",
+    "options": [],
+    "answer": "(1) +5V；5；5V；(2) -12V；-12",
+    "images": [],
+    "optionImages": [],
+    "number": 6,
+    "id": 5
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "填空题",
+    "stem": "7812的输出电压为 V，7905的输出电压为 V。",
+    "options": [],
+    "answer": "(1) 12；+12；12V；(2) -5；-5V",
+    "images": [],
+    "optionImages": [],
+    "number": 7,
+    "id": 6
+  },
+  {
+    "chapter": "2.5 直流稳压电源的组成",
+    "type": "判断题",
+    "stem": "直流电和交流电都不分正负极。",
+    "options": [
+      "A. 对",
+      "B. 错"
+    ],
+    "answer": "错",
+    "images": [],
+    "optionImages": [],
+    "number": 8,
+    "id": 7
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "单选题",
+    "number": 1,
+    "stem": "三极管又称 ____ 管。",
+    "answer": "B",
+    "options": [
+      "A. 二极",
+      "B. 晶体",
+      "C. 开关"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 183,
+    "source": 97
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "单选题",
+    "number": 2,
+    "stem": "三极管的英文名称是（  ）。",
+    "answer": "D",
+    "options": [
+      "A. Diode",
+      "B. Resistance",
+      "C. Amplifier",
+      "D. Transistor"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 184,
+    "source": 97
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "单选题",
+    "number": 3,
+    "stem": "下面哪个器件是三极管？",
+    "answer": "D",
+    "options": [],
+    "images": [
+      "assets/hw-3-1-03.png"
+    ],
+    "optionImages": [],
+    "id": 185,
+    "source": 98
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "单选题",
+    "number": 4,
+    "stem": "下面哪个是三极管的电路符号？",
+    "answer": "C",
+    "options": [],
+    "images": [
+      "assets/hw-3-1-04.png"
+    ],
+    "optionImages": [],
+    "id": 186,
+    "source": 99,
+    "note": "C 有三个电极，发射极带箭头。D 是二极管符号。"
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "多选题",
+    "number": 5,
+    "stem": "三极管的三个极分别为（  ）。",
+    "answer": "ACD",
+    "options": [
+      "A. 基极",
+      "B. 阳极",
+      "C. 发射极",
+      "D. 集电极"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 187,
+    "source": 100
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "多选题",
+    "number": 6,
+    "stem": "以下关于三极管说法正确的是（  ）。",
+    "answer": "BCD",
+    "options": [
+      "A. 三极管是电压控制器件",
+      "B. 三极管是电流控制器件",
+      "C. 三极管有 PNP 和 NPN 两种类型",
+      "D. 三极管也有硅和锗两种材料"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 188,
+    "source": 101
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "多选题",
+    "number": 7,
+    "stem": "三极管的作用有（  ）。",
+    "answer": "AC",
+    "options": [
+      "A. 无触点的开关",
+      "B. 单向导电性",
+      "C. 放大微弱信号",
+      "D. 限幅"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 189,
+    "source": 102
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "填空题",
+    "number": 8,
+    "stem": "请写出图中 1、2、3 脚分别对应的电极名称。",
+    "answer": "集电极；基极；发射极",
+    "options": [],
+    "images": [
+      "assets/hw-3-1-08.png"
+    ],
+    "optionImages": [],
+    "id": 190,
+    "source": 103,
+    "note": "先找有箭头的发射极，再找中间横向接入的基极。"
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "填空题",
+    "number": 9,
+    "stem": "双极型晶体三极管从结构上看可以分成 ____ 和 ____ 两种类型。",
+    "answer": "NPN；PNP",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 191,
+    "source": 104
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "填空题",
+    "number": 10,
+    "stem": "下面两个三极管中，左图是 ____ 型三极管，右图是 ____ 型三极管。",
+    "answer": "NPN；PNP",
+    "options": [],
+    "images": [
+      "assets/hw-3-1-10.png"
+    ],
+    "optionImages": [],
+    "id": 192,
+    "source": 105,
+    "note": "发射极箭头向外为 NPN，向内为 PNP。"
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "填空题",
+    "number": 11,
+    "stem": "半导体三极管通过基极电流控制输出电流，所以属于 ____ 控制器件。",
+    "answer": "电流",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 193,
+    "source": 106
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "填空题",
+    "number": 12,
+    "stem": "三极管除了有开关作用外，还有 ____ 的作用。",
+    "answer": "放大微弱信号",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 194,
+    "source": 106
+  },
+  {
+    "chapter": "3.1 认识三极管",
+    "type": "填空题",
+    "number": 13,
+    "stem": "为使三极管有效放大，发射区掺杂浓度最 ____（高或低），基区宽度最 ____（厚或薄），基区掺杂浓度最 ____（高或低），集电结面积最 ____（大或小）。",
+    "answer": "高；薄；低；大",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 195,
+    "source": 107
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "单选题",
+    "number": 1,
+    "stem": "三极管的集电极的英文单词是（  ）。",
+    "answer": "B",
+    "options": [
+      "A. base",
+      "B. collector",
+      "C. anode",
+      "D. emitter"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 173,
+    "source": 87
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "单选题",
+    "number": 2,
+    "stem": "某三极管工作在放大区，Iʙ 从 12 μA 增加到 22 μA，I꜀ 从 1 mA 增加到 2 mA，交流 β 约为多少？",
+    "answer": "D",
+    "options": [
+      "A. 12",
+      "B. 83",
+      "C. 91",
+      "D. 100"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 174,
+    "source": 88,
+    "note": "β=ΔI꜀/ΔIʙ=1000 μA/10 μA=100。"
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "单选题",
+    "number": 3,
+    "stem": "NPN 三极管处于放大区时，三个脚电位的关系满足（  ）。",
+    "answer": "A",
+    "options": [
+      "A. VC＞VB＞VE",
+      "B. VE＞VB＞VC",
+      "C. VB＞VE，VB＞VC",
+      "D. VC=VB＞VE"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 175,
+    "source": 89
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "单选题",
+    "number": 4,
+    "stem": "晶体三极管中电流分配关系为（  ）。",
+    "answer": "D",
+    "options": [
+      "A. IB=IC+IE",
+      "B. IC=IB+IE",
+      "C. IB≥IC+IE",
+      "D. IE=IB+IC"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 176,
+    "source": 90
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "多选题",
+    "number": 5,
+    "stem": "三极管的输出曲线分哪些区？",
+    "answer": "ACD",
+    "options": [
+      "A. 放大区",
+      "B. 隔离区",
+      "C. 饱和区",
+      "D. 截止区"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 177,
+    "source": 91
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "多选题",
+    "number": 6,
+    "stem": "三极管的开关作用实际上指工作在哪两个区？",
+    "answer": "CD",
+    "options": [
+      "A. 放大区",
+      "B. 隔离区",
+      "C. 饱和区",
+      "D. 截止区"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 178,
+    "source": 92
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "多选题",
+    "number": 7,
+    "stem": "下列说法正确的是（  ）。",
+    "answer": "BD",
+    "options": [
+      "A. 三极管输入特性与二极管正向特性一致",
+      "B. 三极管输入特性是基极电流随发射结电压变化的情况",
+      "C. 三极管输出特性是一组完全平行的直线",
+      "D. 三极管输出特性中一部分是平行的直线"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 179,
+    "source": 93,
+    "note": "按作业答案选 BD。实际放大区曲线只是近似平行。"
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "填空题",
+    "number": 8,
+    "stem": "三极管处于饱和区时，发射结 ____，集电结 ____。",
+    "answer": "正偏；正偏",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 180,
+    "source": 94
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "填空题",
+    "number": 9,
+    "stem": "依次填写三极管在放大区、饱和区、截止区的发射结与集电结偏置情况。从正向偏置、反向偏置、零偏置中选择。",
+    "answer": "放大区为正偏、反偏；饱和区为正偏、正偏；截止区为反偏、反偏",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 181,
+    "source": 95
+  },
+  {
+    "chapter": "3.2 三极管的特性",
+    "type": "填空题",
+    "number": 10,
+    "stem": "三极管输出特性曲线分为三个工作区，分别对应放大状态、____ 状态和 ____ 状态。",
+    "answer": "饱和；截止（顺序可换）",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 182,
+    "source": 96
+  },
+  {
+    "chapter": "3.3 三极管的分析",
+    "type": "单选题",
+    "number": 1,
+    "stem": "测得三极管三个脚的电位如图所示，判断工作区域。",
+    "answer": "C",
+    "options": [
+      "A. 放大区",
+      "B. 截止区",
+      "C. 饱和区",
+      "D. 隔离区"
+    ],
+    "images": [
+      "assets/hw-3-3-01.png"
+    ],
+    "optionImages": [],
+    "id": 167,
+    "source": 81,
+    "note": "基极 3 V 高于发射极 2.3 V 和集电极 2.6 V，两结正偏。"
+  },
+  {
+    "chapter": "3.3 三极管的分析",
+    "type": "单选题",
+    "number": 2,
+    "stem": "根据图中三极管的管脚电位判断工作区域。",
+    "answer": "A",
+    "options": [
+      "A. 放大区",
+      "B. 截止区",
+      "C. 饱和区",
+      "D. 隔离区"
+    ],
+    "images": [
+      "assets/hw-3-3-02.png"
+    ],
+    "optionImages": [],
+    "id": 168,
+    "source": 82,
+    "note": "NPN 管，5 V＞3 V＞2.3 V，发射结正偏，集电结反偏。"
+  },
+  {
+    "chapter": "3.3 三极管的分析",
+    "type": "单选题",
+    "number": 3,
+    "stem": "测得图示三极管基极为 0 V，判断工作区域。",
+    "answer": "B",
+    "options": [
+      "A. 放大区",
+      "B. 截止区",
+      "C. 饱和区",
+      "D. 隔离区"
+    ],
+    "images": [
+      "assets/hw-3-3-03.png"
+    ],
+    "optionImages": [],
+    "id": 169,
+    "source": 83,
+    "note": "NPN 管的基极低于发射极和集电极。"
+  },
+  {
+    "chapter": "3.3 三极管的分析",
+    "type": "填空题",
+    "number": 4,
+    "stem": "电视机电路中处于工作状态的三极管 T，管脚①为 10 V，②为 5.7 V，③为 5 V。判断三个电极和管子类型。",
+    "answer": "① 集电极 C；② 基极 B；③ 发射极 E；NPN",
+    "options": [],
+    "images": [
+      "assets/hw-3-3-04.png"
+    ],
+    "optionImages": [],
+    "id": 170,
+    "source": 84,
+    "note": "②、③ 相差 0.7 V。按正向放大判断，① 电位最高，是 NPN 管的集电极。"
+  },
+  {
+    "chapter": "3.3 三极管的分析",
+    "type": "填空题",
+    "number": 5,
+    "stem": "求第三个电极的电流大小和方向，判断管型，并求 β。",
+    "answer": "6.2 mA；流出；NPN；61",
+    "options": [],
+    "images": [
+      "assets/hw-3-3-05.png"
+    ],
+    "optionImages": [],
+    "id": 171,
+    "source": 85,
+    "note": "② 的 −0.1 mA 表示实际流入。两股流入电流之和为 6.2 mA，从发射极流出。β=I꜀/Iʙ=6.1/0.1=61。"
+  },
+  {
+    "chapter": "3.3 三极管的分析",
+    "type": "填空题",
+    "number": 6,
+    "stem": "依次判断图中四只三极管的工作区。",
+    "answer": "a 放大区；b 截止区；c 截止区；d 放大区",
+    "options": [],
+    "images": [
+      "assets/hw-3-3-06.png"
+    ],
+    "optionImages": [],
+    "id": 172,
+    "source": 86
+  },
+  {
+    "chapter": "3.5 MOS管",
+    "type": "单选题",
+    "number": 1,
+    "stem": "MOS 管又称（  ）。",
+    "answer": "C",
+    "options": [
+      "A. 二极管",
+      "B. 三极管",
+      "C. 场效应管",
+      "D. 可控硅"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 162,
+    "source": 78
+  },
+  {
+    "chapter": "3.5 MOS管",
+    "type": "单选题",
+    "number": 2,
+    "stem": "MOS 管是（  ）。",
+    "answer": "B",
+    "options": [
+      "A. 电流控制型器件",
+      "B. 电压控制型器件"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 163,
+    "source": 78
+  },
+  {
+    "chapter": "3.5 MOS管",
+    "type": "单选题",
+    "number": 3,
+    "stem": "MOS 管与三极管相比最大的优势是（  ）。",
+    "answer": "A",
+    "options": [
+      "A. 功耗低",
+      "B. 工作速度快",
+      "C. 价格低"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 164,
+    "source": 79
+  },
+  {
+    "chapter": "3.5 MOS管",
+    "type": "填空题",
+    "number": 4,
+    "stem": "MOS 管中与三极管的基极、集电极、发射极对应的三个极分别称为 ____、____、____。",
+    "answer": "栅极 G；漏极 D；源极 S",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 165,
+    "source": 79
+  },
+  {
+    "chapter": "3.5 MOS管",
+    "type": "多选题",
+    "number": 5,
+    "stem": "MOS 管的作用有（  ）。",
+    "answer": "AB",
+    "options": [
+      "A. 开关",
+      "B. 放大",
+      "C. 单向导电",
+      "D. 限流"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 166,
+    "source": 80
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "单选题",
+    "number": 1,
+    "stem": "集成运算放大器的符号是（  ）。",
+    "answer": "C",
+    "options": [],
+    "images": [
+      "assets/hw-4-1-01.png"
+    ],
+    "optionImages": [],
+    "id": 153,
+    "source": 72
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "单选题",
+    "number": 2,
+    "stem": "下面哪条是集成运放在线性区工作的条件？",
+    "answer": "C",
+    "options": [
+      "A. 开环",
+      "B. 正反馈",
+      "C. 负反馈",
+      "D. 以上都不是"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 154,
+    "source": 73
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "单选题",
+    "number": 3,
+    "stem": "集成运放在非线性区工作的特点是（  ）。",
+    "answer": "C",
+    "options": [
+      "A. 虚地",
+      "B. 虚短",
+      "C. 虚断",
+      "D. 虚焊"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 155,
+    "source": 73,
+    "note": "输入电流仍可近似为零，但两输入端电压一般不再相等。"
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "多选题",
+    "number": 4,
+    "stem": "集成运放能完成下面哪些电路？",
+    "answer": "ABCD",
+    "options": [
+      "A. 加法、减法电路",
+      "B. 放大电路",
+      "C. 积分、微分电路",
+      "D. 电压比较器"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 156,
+    "source": 74
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "多选题",
+    "number": 5,
+    "stem": "下面哪些是集成运放在非线性区工作的条件？",
+    "answer": "AB",
+    "options": [
+      "A. 开环",
+      "B. 正反馈",
+      "C. 负反馈",
+      "D. 以上都不是"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 157,
+    "source": 74
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "多选题",
+    "number": 6,
+    "stem": "以下电路属于什么系统？",
+    "answer": "BD",
+    "options": [
+      "A. 正反馈",
+      "B. 负反馈",
+      "C. 开环",
+      "D. 闭环"
+    ],
+    "images": [
+      "assets/hw-4-1-06.png"
+    ],
+    "optionImages": [],
+    "id": 158,
+    "source": 75,
+    "note": "输出回到反相端。"
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "多选题",
+    "number": 7,
+    "stem": "集成运放工作在线性区的特点有哪些？",
+    "answer": "AB",
+    "options": [
+      "A. 虚短",
+      "B. 虚断",
+      "C. 虚焊"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 159,
+    "source": 76
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "填空题",
+    "number": 8,
+    "stem": "集成运放有 ____ 个输入端。",
+    "answer": "2",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 160,
+    "source": 76
+  },
+  {
+    "chapter": "4.1 认识集成运放",
+    "type": "填空题",
+    "number": 9,
+    "stem": "集成运放有 ____ 区和 ____ 区两个工作区域。",
+    "answer": "线性；非线性",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 161,
+    "source": 77
+  },
+  {
+    "chapter": "4.2 反相比例运算",
+    "type": "单选题",
+    "number": 1,
+    "stem": "反相比例运放的电压放大倍数与什么因素有关？",
+    "answer": "B",
+    "options": [
+      "A. 运放本身放大倍数",
+      "B. 外围电阻的阻值",
+      "C. 运放上加的电源",
+      "D. 运放所处的环境"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 148,
+    "source": 60
+  },
+  {
+    "chapter": "4.2 反相比例运算",
+    "type": "单选题",
+    "number": 2,
+    "stem": "图中 R₁=1 kΩ，Rf=51 kΩ，uᵢ=30 mV，求输出电压 uₒ（V）。",
+    "answer": "C",
+    "options": [
+      "A. −1.5",
+      "B. +1.53",
+      "C. −1.53",
+      "D. +1.5"
+    ],
+    "images": [
+      "assets/hw-4-2-02.png"
+    ],
+    "optionImages": [],
+    "id": 149,
+    "source": 61,
+    "note": "反相增益为 −Rf/R₁，故 uₒ=−51×0.030 V=−1.53 V。"
+  },
+  {
+    "chapter": "4.2 反相比例运算",
+    "type": "单选题",
+    "number": 3,
+    "stem": "图中 R₁=10 kΩ，若要使 uₒ=−uᵢ，则 Rf 为几 kΩ？",
+    "answer": "D",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 5",
+      "D. 10"
+    ],
+    "images": [
+      "assets/hw-4-2-03.png"
+    ],
+    "optionImages": [],
+    "id": 150,
+    "source": 62,
+    "note": "令 −Rf/R₁=−1，得到 Rf=R₁。"
+  },
+  {
+    "chapter": "4.2 反相比例运算",
+    "type": "单选题",
+    "number": 4,
+    "stem": "运放饱和值的大小与什么因素有关？",
+    "answer": "C",
+    "options": [
+      "A. 运放内部参数结构",
+      "B. 运放本身放大倍数",
+      "C. 所加电源电压",
+      "D. 运放外围的器件"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 151,
+    "source": 63
+  },
+  {
+    "chapter": "4.2 反相比例运算",
+    "type": "判断题",
+    "number": 5,
+    "stem": "反相比例运放只能放大信号，不能缩小信号。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 152,
+    "source": 63,
+    "note": "若 Rf 小于输入电阻，则增益绝对值小于 1。"
+  },
+  {
+    "chapter": "4.3 同相比例运算",
+    "type": "单选题",
+    "number": 1,
+    "stem": "如图，输入电压 vᵢ=5 mV，反馈电阻 Rf=70 kΩ，输出电压为几 mV？",
+    "answer": "A",
+    "options": [
+      "A. 40",
+      "B. 35",
+      "C. 45",
+      "D. 50"
+    ],
+    "images": [
+      "assets/hw-4-3-01.png"
+    ],
+    "optionImages": [],
+    "id": 143,
+    "source": 68,
+    "note": "同相放大倍数为 1+70/10=8。"
+  },
+  {
+    "chapter": "4.3 同相比例运算",
+    "type": "单选题",
+    "number": 2,
+    "stem": "下面电路中能实现 vₒ=vᵢ 运算关系的是（  ）。",
+    "answer": "C",
+    "options": [],
+    "images": [
+      "assets/hw-4-3-02.png"
+    ],
+    "optionImages": [],
+    "id": 144,
+    "source": 69,
+    "reference": true,
+    "note": "看反馈接到了哪一端。C 的输出直接反馈至反相端，是电压跟随器。"
+  },
+  {
+    "chapter": "4.3 同相比例运算",
+    "type": "单选题",
+    "number": 3,
+    "stem": "下面电路中能实现 vₒ=−vᵢ 运算关系的是（  ）。",
+    "answer": "B",
+    "options": [],
+    "images": [
+      "assets/hw-4-3-03.png"
+    ],
+    "optionImages": [],
+    "id": 145,
+    "source": 70,
+    "note": "B 的反相输入电阻和反馈电阻均为 R，增益为 −1。"
+  },
+  {
+    "chapter": "4.3 同相比例运算",
+    "type": "填空题",
+    "number": 4,
+    "stem": "下图电路叫什么？它的电压放大倍数为多少？",
+    "answer": "电压跟随器；1",
+    "options": [],
+    "images": [
+      "assets/hw-4-3-04.png"
+    ],
+    "optionImages": [],
+    "id": 146,
+    "source": 71
+  },
+  {
+    "chapter": "4.3 同相比例运算",
+    "type": "填空题",
+    "number": 5,
+    "stem": "图中 R₁=10 kΩ，Rf=51 kΩ，R₂=8.4 kΩ，Uᵢ=500 mV，求 Uₒ。",
+    "answer": "−2.55 V",
+    "options": [],
+    "images": [
+      "assets/hw-4-3-05.png"
+    ],
+    "optionImages": [],
+    "id": 147,
+    "source": 71,
+    "reference": true,
+    "note": "第一级反相放大，输出 −(51/10)×0.5 V。第二级是跟随器，增益为 1。"
+  },
+  {
+    "chapter": "4.5 电压比较器",
+    "type": "单选题",
+    "number": 1,
+    "stem": "下面哪种情况下集成运放不能进入非线性区？",
+    "answer": "C",
+    "options": [
+      "A. 开环",
+      "B. 正反馈",
+      "C. 负反馈",
+      "D. 闭环"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 138,
+    "source": 64,
+    "note": "按作业选 C。负反馈有助于线性工作，但输入过大、输出达到摆幅极限时，仍会饱和。"
+  },
+  {
+    "chapter": "4.5 电压比较器",
+    "type": "填空题",
+    "number": 2,
+    "stem": "单门限电压比较器可以将三角波变换为 ____ 波。",
+    "answer": "矩形波或方波",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 139,
+    "source": 65
+  },
+  {
+    "chapter": "4.5 电压比较器",
+    "type": "填空题",
+    "number": 3,
+    "stem": "参考电压为零的比较器称为 ____，输入为正弦波时，输出信号为 ____ 波。",
+    "answer": "过零比较器；方波（矩形波）",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 140,
+    "source": 65
+  },
+  {
+    "chapter": "4.5 电压比较器",
+    "type": "填空题",
+    "number": 4,
+    "stem": "图中 R₁=2 kΩ，R₂=3 kΩ。LM324 工作在哪个区？烟雾传感器输出 4 V 时，D₄ 亮还是暗？",
+    "answer": "非线性；亮",
+    "options": [],
+    "images": [
+      "assets/hw-4-5-04.png"
+    ],
+    "optionImages": [],
+    "id": 141,
+    "source": 66,
+    "note": "反相端分压为 5×3/(2+3)=3 V。同相端 4 V 更高，输出高电平，D₄ 亮。"
+  },
+  {
+    "chapter": "4.5 电压比较器",
+    "type": "判断题",
+    "number": 5,
+    "stem": "当比较器的同相输入端电压小于反相输入端电压时，输出端电压为 −Uom。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 142,
+    "source": 67,
+    "note": "按双电源对称饱和模型判断。单电源比较器应看低电平极限。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 1,
+    "stem": "数字电路中机器识别和常用的进制是（  ）。",
+    "answer": "A",
+    "options": [
+      "A. 二进制",
+      "B. 八进制",
+      "C. 十进制",
+      "D. 十六进制"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 125,
+    "source": 53
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 2,
+    "stem": "6 位二进制数最大能表示的十进制整数是（  ）。",
+    "answer": "B",
+    "options": [
+      "A. 64",
+      "B. 63",
+      "C. 32",
+      "D. 31"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 126,
+    "source": 54,
+    "note": "最大值 2⁶−1，别把状态数当成最大值。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 3,
+    "stem": "在进位计数制中，当某一位的值达到某个固定量时就向高位进位。这个固定量称为什么？",
+    "answer": "D",
+    "options": [
+      "A. 解码",
+      "B. 尾数",
+      "C. 原码",
+      "D. 基数"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 127,
+    "source": 54
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 4,
+    "stem": "十六进制中的 D 相当于十进制中的（  ）。",
+    "answer": "C",
+    "options": [
+      "A. 11",
+      "B. 12",
+      "C. 13",
+      "D. 14"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 128,
+    "source": 55
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 5,
+    "stem": "二进制数 101001 转换成十进制数是（  ）。",
+    "answer": "D",
+    "options": [
+      "A. 35",
+      "B. 37",
+      "C. 39",
+      "D. 41"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 129,
+    "source": 55,
+    "note": "2⁵+2³+2⁰=41。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 6,
+    "stem": "将二进制数 101001101100 转换成十六进制。",
+    "answer": "B",
+    "options": [
+      "A. A68",
+      "B. A6C",
+      "C. E3B",
+      "D. A6D"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 130,
+    "source": 56,
+    "note": "从右向左每四位一组，1010、0110、1100 对应 A、6、C。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "单选题",
+    "number": 7,
+    "stem": "十进制数 88 等于十六进制数（  ）。",
+    "answer": "C",
+    "options": [
+      "A. 46H",
+      "B. 68H",
+      "C. 58H",
+      "D. 5CH"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 131,
+    "source": 56
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "多选题",
+    "number": 8,
+    "stem": "电子线路中的信号分为哪几种？",
+    "answer": "AB",
+    "options": [
+      "A. 模拟信号",
+      "B. 数字信号",
+      "C. 杂波信号",
+      "D. 谐波信号"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 132,
+    "source": 57
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "填空题",
+    "number": 9,
+    "stem": "十进制数 100 转换为二进制为 ____。",
+    "answer": "1100100",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 133,
+    "source": 57,
+    "note": "100=64+32+4。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "填空题",
+    "number": 10,
+    "stem": "请写出十进制数 1、5、9、12、14 分别对应的四位二进制数。",
+    "answer": "0001；0101；1001；1100；1110",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 134,
+    "source": 58
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "判断题",
+    "number": 11,
+    "stem": "对于七进制而言，70 为有效码。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 135,
+    "source": 59,
+    "note": "七进制的数码只有 0～6。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "判断题",
+    "number": 12,
+    "stem": "十六进制数有 0、1、2、…、14、15 等 16 个数码。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 136,
+    "source": 59,
+    "note": "大于 9 的单个数码写成 A～F。"
+  },
+  {
+    "chapter": "5.1 数制与转换",
+    "type": "判断题",
+    "number": 13,
+    "stem": "任意的十进制数转化成 R 进制，方法是除 R 取余，逆序排列。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 137,
+    "source": 59,
+    "note": "按作业给分口径，本题指非负整数。小数部分需乘 R 取整，顺序排列。"
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 1,
+    "stem": "逻辑函数有 n 个变量时，共有几种变量取值组合？",
+    "answer": "D",
+    "options": [
+      "A. 2n",
+      "B. n",
+      "C. n²",
+      "D. 2ⁿ"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 108,
+    "source": 42
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 2,
+    "stem": "在什么输入情况下“与”运算的结果是逻辑 1？",
+    "answer": "D",
+    "options": [
+      "A. 全部输入是 0",
+      "B. 任一输入是 0",
+      "C. 仅一输入是 0",
+      "D. 全部输入是 1"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 109,
+    "source": 42
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 3,
+    "stem": "以下表达式中符合逻辑运算法则的是（  ）。",
+    "answer": "A",
+    "options": [
+      "A. A+1=1",
+      "B. 1+1=10",
+      "C. C+C=2C",
+      "D. AA=1"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 110,
+    "source": 43
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 4,
+    "stem": "数字电路中的工作信号为（  ）。",
+    "answer": "B",
+    "options": [
+      "A. 随时间连续变化的电信号",
+      "B. 脉冲信号",
+      "C. 直流信号",
+      "D. 交流信号"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 111,
+    "source": 43
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 5,
+    "stem": "逻辑代数中变量的取值是（  ）。",
+    "answer": "A",
+    "options": [
+      "A. 0 和 1 两个值",
+      "B. 0～9 中的任意值",
+      "C. 普通代数中的任何值",
+      "D. 0～7 中的任意值"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 112,
+    "source": 44
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 6,
+    "stem": "逻辑图和输入 A、B 的波形如图所示，分析 t₁ 时刻的输出。",
+    "answer": "A",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. 任意值",
+      "D. 不确定"
+    ],
+    "images": [
+      "assets/hw-5-2-06.png"
+    ],
+    "optionImages": [],
+    "id": 113,
+    "source": 44,
+    "note": "此时 A、B 同为 1，异或结果为 0。"
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 7,
+    "stem": "根据输入 A、B 和输出 F 的波形，判断逻辑门类型。",
+    "answer": "C",
+    "options": [
+      "A. 与非门",
+      "B. 或非门",
+      "C. 异或门",
+      "D. 与门"
+    ],
+    "images": [
+      "assets/hw-5-2-07.png"
+    ],
+    "optionImages": [],
+    "id": 114,
+    "source": 45,
+    "note": "只在两输入不同时输出为 1。"
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 8,
+    "stem": "如图所示逻辑电路的逻辑式为 F=（  ）。",
+    "answer": "D",
+    "options": [
+      "A. ¬(AB+C)",
+      "B. ¬A·C+B",
+      "C. AB+C",
+      "D. ¬A·C+AB"
+    ],
+    "images": [
+      "assets/hw-5-2-08.png"
+    ],
+    "optionImages": [],
+    "id": 115,
+    "source": 46
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 9,
+    "stem": "下面哪个是或门的逻辑符号？",
+    "answer": "D",
+    "options": [],
+    "images": [
+      "assets/hw-5-2-09.png"
+    ],
+    "optionImages": [],
+    "id": 116,
+    "source": 47,
+    "note": "“≥1”表示至少一个输入为 1 时输出为 1。"
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 10,
+    "stem": "下面逻辑图的表达式是（  ）。",
+    "answer": "C",
+    "options": [
+      "A. F=A+B",
+      "B. F=A⊕B",
+      "C. F=A·B",
+      "D. F=¬(AB)"
+    ],
+    "images": [
+      "assets/hw-5-2-10.png"
+    ],
+    "optionImages": [],
+    "id": 117,
+    "source": 48
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 11,
+    "stem": "图中当 A=1、B=0 时，输出 F 为（  ）。",
+    "answer": "B",
+    "options": [
+      "A. 0",
+      "B. 1",
+      "C. 2",
+      "D. 3"
+    ],
+    "images": [
+      "assets/hw-5-2-11.png"
+    ],
+    "optionImages": [],
+    "id": 118,
+    "source": 49
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "单选题",
+    "number": 12,
+    "stem": "下图中哪个逻辑门能实现 F=¬A·B+A·¬B？",
+    "answer": "D",
+    "options": [],
+    "images": [
+      "assets/hw-5-2-12.png"
+    ],
+    "optionImages": [],
+    "id": 119,
+    "source": 50,
+    "note": "这是两输入异或的标准形式。"
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "判断题",
+    "number": 13,
+    "stem": "若两个函数具有相同的真值表，则两个逻辑函数必然相等。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 120,
+    "source": 51
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "判断题",
+    "number": 14,
+    "stem": "逻辑运算中，A+A+1=1。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 121,
+    "source": 51
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "判断题",
+    "number": 15,
+    "stem": "逻辑变量只有 1 和 0 两种取值。这里的 1 和 0 既可以表示数量的大小，又可以表示完全对立的两种状态。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 122,
+    "source": 51
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "多选题",
+    "number": 16,
+    "stem": "逻辑变量的取值 1 和 0 可以表示（  ）。",
+    "answer": "ABCD",
+    "options": [
+      "A. 开关的闭合与断开",
+      "B. 电位的高、低",
+      "C. 真与假",
+      "D. 电流的有与无"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 123,
+    "source": 52
+  },
+  {
+    "chapter": "5.2 逻辑门电路",
+    "type": "多选题",
+    "number": 17,
+    "stem": "逻辑门电路中最基本的三个门是什么？",
+    "answer": "ABC",
+    "options": [
+      "A. 与",
+      "B. 或",
+      "C. 非",
+      "D. 亦或"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 124,
+    "source": 52
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 1,
+    "stem": "化简逻辑函数 F=AB+B。",
+    "answer": "A",
+    "options": [
+      "A. B",
+      "B. A",
+      "C. A 异或 B",
+      "D. A+B"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 87,
+    "source": 29,
+    "note": "提出 B 后得到 B(A+1)=B。"
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 2,
+    "stem": "逻辑函数中的“与”对应的逻辑代数运算关系是（  ）。",
+    "answer": "B",
+    "options": [
+      "A. 逻辑加",
+      "B. 逻辑乘",
+      "C. 逻辑非",
+      "D. 逻辑或"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 88,
+    "source": 29
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 3,
+    "stem": "逻辑函数的描述有多种，下列仅哪种描述是唯一的？",
+    "answer": "B",
+    "options": [
+      "A. 逻辑函数表达式",
+      "B. 真值表",
+      "C. 逻辑电路图",
+      "D. 语言描述"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 89,
+    "source": 30
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 4,
+    "stem": "三变量的真值表输入有几种不同的取值？",
+    "answer": "B",
+    "options": [
+      "A. 3",
+      "B. 8",
+      "C. 4",
+      "D. 9"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 90,
+    "source": 30
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 5,
+    "stem": "表示任意两位无符号十进制数需要几位二进制数？",
+    "answer": "B",
+    "options": [
+      "A. 6",
+      "B. 7",
+      "C. 8",
+      "D. 9"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 91,
+    "source": 31,
+    "note": "最大值为 99，6 位最大为 63，7 位最大为 127。"
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 6,
+    "stem": "已知组合逻辑电路如图，哪个选项能表示输出量 Y？",
+    "answer": "A",
+    "options": [],
+    "images": [
+      "assets/hw-5-3-06.png"
+    ],
+    "optionImages": [],
+    "id": 92,
+    "source": 31,
+    "note": "从上支路开始，B 先取反再与 A 进行与非运算。下支路是 B+C，末级为或非门。"
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 7,
+    "stem": "根据所给真值表，选择电路的逻辑表达式。",
+    "answer": "C",
+    "options": [
+      "A. Y=C",
+      "B. Y=ABC",
+      "C. Y=AB+C",
+      "D. Y=BC+C"
+    ],
+    "images": [
+      "assets/hw-5-3-07.png"
+    ],
+    "optionImages": [],
+    "id": 93,
+    "source": 32,
+    "note": "C 为 1 时输出都为 1。C 为 0 时，只有 AB=11 输出才为 1。"
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 8,
+    "stem": "如图所示的电路，输出 F 的状态是（  ）。",
+    "answer": "D",
+    "options": [
+      "A. A",
+      "B. A 非",
+      "C. 1",
+      "D. 0"
+    ],
+    "images": [
+      "assets/hw-5-3-08.png"
+    ],
+    "optionImages": [],
+    "id": 94,
+    "source": 32,
+    "reference": true,
+    "note": "异或门将 A 与常数 1 异或，得到 A 的反相。末级或非门输出 ¬(A+¬A)=0。"
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "单选题",
+    "number": 9,
+    "stem": "如图所示，电路实现的逻辑关系为（  ）。",
+    "answer": "C",
+    "options": [
+      "A. Y=AB",
+      "B. Y=¬A·¬B",
+      "C. Y=¬(AB)",
+      "D. Y=¬(A+B)"
+    ],
+    "images": [
+      "assets/hw-5-3-09.png"
+    ],
+    "optionImages": [],
+    "id": 95,
+    "source": 33
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 10,
+    "stem": "逻辑代数的运算规则和普通代数是一致的。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 96,
+    "source": 33
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 11,
+    "stem": "反演律又称摩根定律，经常用于逻辑函数的变换。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 97,
+    "source": 34
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 12,
+    "stem": "因为 A+B+AB=A+B 成立，所以 AB=0 成立。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 98,
+    "source": 34,
+    "note": "令 A=B=1 即得反例。逻辑运算不能这样消项。"
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 13,
+    "stem": "若两个逻辑函数具有不同的真值表，则两个逻辑函数必然不相等。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 99,
+    "source": 34
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 14,
+    "stem": "逻辑变量的取值中，1 比 0 大。",
+    "answer": "错",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 100,
+    "source": 34
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 15,
+    "stem": "“与运算”用乘积 AB 表示，当 A、B 都为 1 时，其值为 1，否则为 0。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 101,
+    "source": 35
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 16,
+    "stem": "波形图反映了各个逻辑变量的逻辑值随时间变化的规律。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 102,
+    "source": 35
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 17,
+    "stem": "逻辑函数的各种描述方法之间均可以相互转换。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 103,
+    "source": 35
+  },
+  {
+    "chapter": "5.3 逻辑代数的基本运算",
+    "type": "判断题",
+    "number": 18,
+    "stem": "任何逻辑函数表达式都可以用与非门来实现。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 104,
+    "source": 35,
+    "reference": true,
+    "note": "与非门输入并接即可取反，再用反演律构造与、或运算。"
+  },
+  {
+    "chapter": "5.4 组合逻辑控制应用电路",
+    "type": "简答题",
+    "number": 1,
+    "stem": "设计产品质量检测电路。三项指标 A、B、C 中，A 必须达标，且至少两项达标才算合格。说明变量、列真值表、写出并化简表达式，画普通门和全与非门两种逻辑图。",
+    "answer": "Y=A(B+C)=AB+AC",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 105,
+    "source": 36,
+    "reference": true,
+    "note": "各项达标取 1，合格取 Y=1。按 ABC 从 000 到 111 排列，Y 为 0000 0111。合格项是 101、110、111。展开为 A·¬B·C+AB·¬C+ABC，把 ABC 重复一次配对，得 AC+AB。普通门先把 B、C 接或门，再与 A 相与。全与非门令 P=¬(AB)、Q=¬(AC)，末级 Y=¬(PQ)。"
+  },
+  {
+    "chapter": "5.4 组合逻辑控制应用电路",
+    "type": "简答题",
+    "number": 2,
+    "stem": "设计三位二进制代码 ABC 的奇校验位产生电路。按题意，代码中 1 的个数为奇数时 Y=1，否则 Y=0。",
+    "answer": "Y=A⊕B⊕C",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 106,
+    "source": 38,
+    "reference": true,
+    "note": "按 000 到 111 的顺序，Y 为 0110 1001。取值为 1 的行是 001、010、100、111。先用异或门产生 X=A⊕B，再接第二个异或门输出 X⊕C。这里按题设检测奇数个 1。"
+  },
+  {
+    "chapter": "5.4 组合逻辑控制应用电路",
+    "type": "简答题",
+    "number": 3,
+    "stem": "分析下图组合逻辑电路的功能，写出表达式、化简过程和真值表。",
+    "answer": "异或门，Y=A⊕B",
+    "options": [],
+    "images": [
+      "assets/hw-5-4-03.png"
+    ],
+    "optionImages": [],
+    "id": 107,
+    "source": 40,
+    "reference": true,
+    "note": "设左侧与非门输出 P=¬(AB)，中间两门分别为 ¬(AP)、¬(BP)。末级与非得到 Y=AP+BP=(A+B)¬(AB)=A·¬B+¬A·B。输入 00、01、10、11 对应输出 0、1、1、0。"
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "单选题",
+    "number": 1,
+    "stem": "编码器用 5 位二进制代码可对（  ）个信号进行编码。",
+    "answer": "B",
+    "options": [
+      "A. 64",
+      "B. 32",
+      "C. 128",
+      "D. 16"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 80,
+    "source": 26
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "单选题",
+    "number": 2,
+    "stem": "对 30 个信号进行编码需要使用几位二进制代码？",
+    "answer": "C",
+    "options": [
+      "A. 3",
+      "B. 4",
+      "C. 5",
+      "D. 6"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 81,
+    "source": 26,
+    "reference": true
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "判断题",
+    "number": 3,
+    "stem": "编码的功能与译码的功能相反。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 82,
+    "source": 27
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "判断题",
+    "number": 4,
+    "stem": "编码器是一种多输入、少输出的逻辑电路。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 83,
+    "source": 27
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "填空题",
+    "number": 5,
+    "stem": "用二进制表示有关对象（信号）的过程称为 ____。",
+    "answer": "编码",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 84,
+    "source": 28
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "填空题",
+    "number": 6,
+    "stem": "1 位二进制代码可以表示 ____ 种状态。",
+    "answer": "2",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 85,
+    "source": 28
+  },
+  {
+    "chapter": "6.1 了解编码和译码",
+    "type": "填空题",
+    "number": 7,
+    "stem": "十进制数 86 用 8421 BCD 码表示为 ____。",
+    "answer": "1000 0110",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 86,
+    "source": 28
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 1,
+    "stem": "16 位输入的二进制编码器，其输出端有（  ）位。",
+    "answer": "C",
+    "options": [
+      "A. 256",
+      "B. 128",
+      "C. 4",
+      "D. 3"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 70,
+    "source": 20
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 2,
+    "stem": "74LS148 优先顺序为 I₇ 到 I₀，输入低电平有效，输出反码。当 I₇… I₀=11010101 时，Y₂Y₁Y₀ 为（  ）。",
+    "answer": "D",
+    "options": [
+      "A. 100",
+      "B. 001",
+      "C. 111",
+      "D. 010"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 71,
+    "source": 20,
+    "reference": true,
+    "note": "最高优先级有效输入为 I₅，101 逐位取反得到 010。"
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 3,
+    "stem": "若有 50 个编码对象，要求输出二进制代码至少为几位？",
+    "answer": "B",
+    "options": [
+      "A. 5",
+      "B. 6",
+      "C. 10",
+      "D. 50"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 72,
+    "source": 21,
+    "note": "2⁵＜50≤2⁶。"
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 4,
+    "stem": "优先编码器同时有两个或以上信号输入时，按（  ）给输入信号编码。",
+    "answer": "D",
+    "options": [
+      "A. 高电平",
+      "B. 低电平",
+      "C. 高频率",
+      "D. 高优先级"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 73,
+    "source": 21
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 5,
+    "stem": "74LS148 低电平输入有效、反码输出。对 I₅ 编码时输出为（  ）。",
+    "answer": "C",
+    "options": [
+      "A. 000",
+      "B. 101",
+      "C. 010",
+      "D. 100"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 74,
+    "source": 22
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 6,
+    "stem": "某二进制编码器输入高电平有效，原码输出。输入 y₇…y₀=01000000 时，输出 CBA 为（  ）。",
+    "answer": "D",
+    "options": [
+      "A. 010",
+      "B. 101",
+      "C. 111",
+      "D. 110"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 75,
+    "source": 22
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "单选题",
+    "number": 7,
+    "stem": "编码器的逻辑功能是（  ）。",
+    "answer": "B",
+    "options": [
+      "A. 把某种二进制代码转换成某种输出状态",
+      "B. 将某种状态转换成相应的二进制代码",
+      "C. 把十进制数转换成二进制数",
+      "D. 把二进制数转换成十进制数"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 76,
+    "source": 23
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "判断题",
+    "number": 8,
+    "stem": "在优先编码器电路中允许同时输入 2 个以上的编码信号。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 77,
+    "source": 23
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "填空题",
+    "number": 9,
+    "stem": "01101001 是 8421 BCD 码，表示一个 ____（2、10、16）进制数，其值为 ____。",
+    "answer": "10；69",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 78,
+    "source": 24,
+    "note": "分作 0110 和 1001 两组，各代表一位十进制数字。"
+  },
+  {
+    "chapter": "6.2 常用编码器",
+    "type": "填空题",
+    "number": 10,
+    "stem": "根据左图，填写右表中 74LS148 的四组输出。",
+    "answer": "111；110；101；100",
+    "options": [],
+    "images": [
+      "assets/hw-6-2-10.png"
+    ],
+    "optionImages": [],
+    "id": 79,
+    "source": 25,
+    "note": "低有效，优先选编号最大的 0，再对编号取反。第一行无有效输入。"
+  },
+  {
+    "chapter": "6.3 通用译码器",
+    "type": "单选题",
+    "number": 1,
+    "stem": "一个 8421 BCD 码译码器的数据输入线与译码输出线的组合是（  ）。",
+    "answer": "C",
+    "options": [
+      "A. 4∶6",
+      "B. 1∶10",
+      "C. 4∶10",
+      "D. 2∶4"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 64,
+    "source": 17
+  },
+  {
+    "chapter": "6.3 通用译码器",
+    "type": "单选题",
+    "number": 2,
+    "stem": "74LS42 输出低电平有效，输入 A₃A₂A₁A₀=1000 时，按 Y₀ 到 Y₉ 的顺序输出为（  ）。",
+    "answer": "D",
+    "options": [
+      "A. 0000000010",
+      "B. 1011111111",
+      "C. 0100000000",
+      "D. 1111111101"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 65,
+    "source": 17,
+    "note": "输入为十进制 8，仅第 8 路有效。"
+  },
+  {
+    "chapter": "6.3 通用译码器",
+    "type": "单选题",
+    "number": 3,
+    "stem": "一片四位二进制译码器，输出函数最多有几个？",
+    "answer": "D",
+    "options": [
+      "A. 1",
+      "B. 8",
+      "C. 10",
+      "D. 16"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 66,
+    "source": 18
+  },
+  {
+    "chapter": "6.3 通用译码器",
+    "type": "单选题",
+    "number": 4,
+    "stem": "译码器的输入地址线为 4 根，输出线为多少根？",
+    "answer": "C",
+    "options": [
+      "A. 8",
+      "B. 12",
+      "C. 16",
+      "D. 20"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 67,
+    "source": 18
+  },
+  {
+    "chapter": "6.3 通用译码器",
+    "type": "判断题",
+    "number": 5,
+    "stem": "译码器哪个输出信号有效取决于译码器的地址输入信号。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 68,
+    "source": 19
+  },
+  {
+    "chapter": "6.3 通用译码器",
+    "type": "判断题",
+    "number": 6,
+    "stem": "二进制译码器的有效电平可以是高电平，也可以是低电平。",
+    "answer": "对",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 69,
+    "source": 19
+  },
+  {
+    "chapter": "6.4 数码管及显示译码器",
+    "type": "单选题",
+    "number": 1,
+    "stem": "共阳极七段数码管显示数字 5 时，a～g 应该为（  ）。",
+    "answer": "D",
+    "options": [
+      "A. 1011011",
+      "B. 0100000",
+      "C. 1100000",
+      "D. 0100100"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 58,
+    "source": 12,
+    "note": "共阳极低电平点亮。5 需要点亮 a、c、d、f、g。"
+  },
+  {
+    "chapter": "6.4 数码管及显示译码器",
+    "type": "单选题",
+    "number": 2,
+    "stem": "译码器的逻辑功能是（  ）。",
+    "answer": "A",
+    "options": [
+      "A. 把二进制代码转换成逻辑事件",
+      "B. 把二进制数转换成其它进制的数",
+      "C. 把逻辑事件转换成二进制代码",
+      "D. 把逻辑事件转换成十进制代码"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 59,
+    "source": 12,
+    "reference": true
+  },
+  {
+    "chapter": "6.4 数码管及显示译码器",
+    "type": "单选题",
+    "number": 3,
+    "stem": "在二进制通用译码器中，输入 4 位代码，则有（  ）位输出信号。",
+    "answer": "D",
+    "options": [
+      "A. 2",
+      "B. 4",
+      "C. 8",
+      "D. 16"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 60,
+    "source": 13
+  },
+  {
+    "chapter": "6.4 数码管及显示译码器",
+    "type": "单选题",
+    "number": 4,
+    "stem": "根据逻辑状态表，指出能实现该功能的逻辑部件。",
+    "answer": "B",
+    "options": [
+      "A. 十进制译码器",
+      "B. 二进制译码器",
+      "C. 二进制编码器",
+      "D. 十进制编码器"
+    ],
+    "images": [
+      "assets/hw-6-4-04.png"
+    ],
+    "optionImages": [],
+    "id": 61,
+    "source": 14
+  },
+  {
+    "chapter": "6.4 数码管及显示译码器",
+    "type": "单选题",
+    "number": 5,
+    "stem": "图中译码器输入 DCBA=0111，各输出端 abcdefg 的电平应为（  ）。",
+    "answer": "D",
+    "options": [
+      "A. 1101101",
+      "B. 0000001",
+      "C. 1110000",
+      "D. 0001111"
+    ],
+    "images": [
+      "assets/hw-6-4-05.png"
+    ],
+    "optionImages": [],
+    "id": 62,
+    "source": 15,
+    "note": "数字 7 点亮 a、b、c，图中公共端接正电源。"
+  },
+  {
+    "chapter": "6.4 数码管及显示译码器",
+    "type": "填空题",
+    "number": 6,
+    "stem": "按电路填写表中编码输出、译码输入、七段电平和显示数字。",
+    "answer": "100；0011；0000110；3",
+    "options": [],
+    "images": [
+      "assets/hw-6-4-06.png"
+    ],
+    "optionImages": [],
+    "id": 63,
+    "source": 16,
+    "reference": true,
+    "note": "截图中四空均有正确标记。输入中编号最高的有效端是 I₃，反码 100 经反相得到 011。"
+  },
+  {
+    "chapter": "7.1 了解计数器",
+    "type": "单选题",
+    "number": 1,
+    "stem": "下图的触发器采用哪种触发方式？",
+    "answer": "B",
+    "options": [
+      "A. 上升沿",
+      "B. 下降沿",
+      "C. 高电平",
+      "D. 低电平"
+    ],
+    "images": [
+      "assets/hw-7-1-01.png"
+    ],
+    "optionImages": [],
+    "id": 52,
+    "source": 8,
+    "reference": true,
+    "note": "时钟端有边沿标记和小圆圈，表示下降沿。"
+  },
+  {
+    "chapter": "7.1 了解计数器",
+    "type": "多选题",
+    "number": 2,
+    "stem": "计数器能实现下面哪些功能？",
+    "answer": "ABCD",
+    "options": [
+      "A. 计数",
+      "B. 定时",
+      "C. 分频",
+      "D. 信号产生"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 53,
+    "source": 9
+  },
+  {
+    "chapter": "7.1 了解计数器",
+    "type": "填空题",
+    "number": 3,
+    "stem": "按照计数脉冲的输入方式，可以分为 ____ 计数器和 ____ 计数器。",
+    "answer": "同步；异步",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 54,
+    "source": 9,
+    "reference": true
+  },
+  {
+    "chapter": "7.1 了解计数器",
+    "type": "填空题",
+    "number": 4,
+    "stem": "按照计数的进制，计数器可以分为 ____ 计数器、____ 计数器和 ____ 计数器。",
+    "answer": "二进制；十进制；任意进制",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 55,
+    "source": 10
+  },
+  {
+    "chapter": "7.1 了解计数器",
+    "type": "填空题",
+    "number": 5,
+    "stem": "按照计数脉冲的增减，可以分为 ____ 计数器、____ 计数器和 ____ 计数器。",
+    "answer": "加法；减法；可逆（加减）",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 56,
+    "source": 10,
+    "reference": true
+  },
+  {
+    "chapter": "7.1 了解计数器",
+    "type": "填空题",
+    "number": 6,
+    "stem": "下图是一个 ____ 进制的、____ 触发的 ____ 法计数器。",
+    "answer": "十；下降沿；加",
+    "options": [],
+    "images": [
+      "assets/hw-7-1-06.png"
+    ],
+    "optionImages": [],
+    "id": 57,
+    "source": 11,
+    "reference": true,
+    "note": "从 0000 递增到 1001，下一次下降沿回到 0000。"
+  },
+  {
+    "chapter": "7.2 同步二进制计数器",
+    "type": "填空题",
+    "number": 1,
+    "stem": "一个计数器的位数为 5，它的模最大可以为 ____。",
+    "answer": "32",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 46,
+    "source": 4,
+    "note": "5 个二值位最多表示 2⁵ 种状态。"
+  },
+  {
+    "chapter": "7.2 同步二进制计数器",
+    "type": "填空题",
+    "number": 2,
+    "stem": "计数器用于对 ____ 计数，还可作 ____ 器用。",
+    "answer": "脉冲；分频",
+    "options": [],
+    "images": [],
+    "optionImages": [],
+    "id": 47,
+    "source": 4,
+    "reference": true
+  },
+  {
+    "chapter": "7.2 同步二进制计数器",
+    "type": "填空题",
+    "number": 3,
+    "stem": "74LS161 的 R̅ᴅ、LD ̅ 各是什么控制端、什么电平有效？EP、ET 是什么控制端？两者都为 1 时处于什么状态？",
+    "answer": "清零；低；置数；低；计数使能；计数",
+    "options": [],
+    "images": [
+      "assets/hw-7-2-03.png"
+    ],
+    "optionImages": [],
+    "id": 48,
+    "source": 5,
+    "reference": true,
+    "note": "前提是清零和置数均无效。清零异步，置数同步。"
+  },
+  {
+    "chapter": "7.2 同步二进制计数器",
+    "type": "单选题",
+    "number": 4,
+    "stem": "74LS161 的置数控制端与脉冲是（  ）的。",
+    "answer": "A",
+    "options": [
+      "A. 同步",
+      "B. 异步",
+      "C. 同相",
+      "D. 反相"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 49,
+    "source": 6
+  },
+  {
+    "chapter": "7.2 同步二进制计数器",
+    "type": "单选题",
+    "number": 5,
+    "stem": "74LS161 的清零端与脉冲是（  ）的。",
+    "answer": "B",
+    "options": [
+      "A. 同步",
+      "B. 异步",
+      "C. 同相",
+      "D. 反相"
+    ],
+    "images": [],
+    "optionImages": [],
+    "id": 50,
+    "source": 6,
+    "reference": true,
+    "note": "清零端拉低即可复位，无须等上升沿。"
+  },
+  {
+    "chapter": "7.2 同步二进制计数器",
+    "type": "单选题",
+    "number": 6,
+    "stem": "图中 Q₂、Q₁、Q₀ 是哪种计数器的输出时序？",
+    "answer": "B",
+    "options": [
+      "A. 下降沿触发的 6 进制加法计数器",
+      "B. 下降沿触发的 5 进制加法计数器",
+      "C. 上升沿触发的 6 进制加法计数器",
+      "D. 上升沿触发的 5 进制加法计数器"
+    ],
+    "images": [
+      "assets/hw-7-2-06.png"
+    ],
+    "optionImages": [],
+    "id": 51,
+    "source": 7,
+    "reference": true,
+    "note": "每次 CP 下降沿更新，依次为 000、001、010、011、100，然后回到 000。"
+  },
+  {
+    "chapter": "7.3 任意进制设计",
+    "type": "填空题",
+    "number": 1,
+    "stem": "图中 74LS161 构成几进制计数器？",
+    "answer": "15",
+    "options": [],
+    "images": [
+      "assets/hw-7-3-01.png"
+    ],
+    "optionImages": [],
+    "id": 43,
+    "source": 1,
+    "reference": true,
+    "note": "Q₃Q₂Q₁ 首次同时为 1 时为 1110，即 14。下一上升沿同步置入 0，循环包含 0～14，共 15 个状态。"
+  },
+  {
+    "chapter": "7.3 任意进制设计",
+    "type": "填空题",
+    "number": 2,
+    "stem": "图中 74LS161 构成几进制计数器？",
+    "answer": "9",
+    "options": [],
+    "images": [
+      "assets/hw-7-3-02.png"
+    ],
+    "optionImages": [],
+    "id": 44,
+    "source": 2,
+    "reference": true,
+    "note": "Q₃ 首次变为 1 时为 1000，即 8。下一上升沿置入 0，模为 8−0+1=9。"
+  },
+  {
+    "chapter": "7.3 任意进制设计",
+    "type": "填空题",
+    "number": 3,
+    "stem": "图中 D₀ 接高电平，电路是几进制计数器？",
+    "answer": "14",
+    "options": [],
+    "images": [
+      "assets/hw-7-3-03.png"
+    ],
+    "optionImages": [],
+    "id": 45,
+    "source": 3,
+    "reference": true,
+    "note": "到 1110 后同步置入 0001，稳态循环为 1～14，模为 14。"
   }
 ]
